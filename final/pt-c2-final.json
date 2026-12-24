@@ -1,0 +1,2866 @@
+{
+ "id": "pt-c2-final",
+ "level": "C2",
+ "revision": "1",
+ "title_en": "Exame final de C2",
+ "title_ar": "امتحان المستوى C2 النهائي",
+ "maxAttempts": 3,
+ "passRatio": 0.7,
+ "windowDays": 7,
+ "take": 20,
+ "productionStatus": "ready",
+ "releaseStatus": "preview_ready",
+ "questionErrors": [],
+ "questions": [
+  {
+   "id": "pt-c2-day01-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se você diz que o cliente está tranquilo, eu acredito. Só quero ver o e-mail.",
+   "sentencePt": "Se você diz que o cliente está tranquilo, eu acredito. Só quero ver o e-mail.",
+   "choices": [
+    "إن كنت تقول إن العميل هادئ، فأنا أصدّق. أريد فقط أن أرى البريد.",
+    "عظيم. الآن اشرح لي كيف يصل هذا إلى العميل دون أن يمرّ بي.",
+    "لنقل إن الاجتماع كان مثمراً، إن كان الثمر هو حساب الوقت.",
+    "كان قراراً جريئاً، خصوصاً لأنه اتُّخذ دون استشارة."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day01",
+   "sourceSentenceId": "pt-c2-day01-s05",
+   "explanationAr": "«Se você diz que o cliente está tranquilo, eu acredito. Só quero ver o e-mail.» معناها «إن كنت تقول إن العميل هادئ، فأنا أصدّق. أريد فقط أن أرى البريد.»."
+  },
+  {
+   "id": "pt-c2-day01-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Foi uma decisão corajosa, principalmente por ter sido tomada sem consulta.",
+   "sentencePt": "Foi uma decisão corajosa, principalmente por ter sido tomada sem consulta.",
+   "choices": [
+    "لنقل إن الاجتماع كان مثمراً، إن كان الثمر هو حساب الوقت.",
+    "كان قراراً جريئاً، خصوصاً لأنه اتُّخذ دون استشارة.",
+    "عظيم. الآن اشرح لي كيف يصل هذا إلى العميل دون أن يمرّ بي.",
+    "إن كنت تقول إن العميل هادئ، فأنا أصدّق. أريد فقط أن أرى البريد."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day01",
+   "sourceSentenceId": "pt-c2-day01-s08",
+   "explanationAr": "«Foi uma decisão corajosa, principalmente por ter sido tomada sem consulta.» معناها «كان قراراً جريئاً، خصوصاً لأنه اتُّخذ دون استشارة.»."
+  },
+  {
+   "id": "pt-c2-day01-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ótimo. Agora me explica como isso chega ao cliente sem passar por mim.",
+   "sentencePt": "Ótimo. Agora me explica como isso chega ao cliente sem passar por mim.",
+   "choices": [
+    "لنقل إن الاجتماع كان مثمراً، إن كان الثمر هو حساب الوقت.",
+    "عظيم. الآن اشرح لي كيف يصل هذا إلى العميل دون أن يمرّ بي.",
+    "كان قراراً جريئاً، خصوصاً لأنه اتُّخذ دون استشارة.",
+    "إن كنت تقول إن العميل هادئ، فأنا أصدّق. أريد فقط أن أرى البريد."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day01",
+   "sourceSentenceId": "pt-c2-day01-s06",
+   "explanationAr": "«Ótimo. Agora me explica como isso chega ao cliente sem passar por mim.» معناها «عظيم. الآن اشرح لي كيف يصل هذا إلى العميل دون أن يمرّ بي.»."
+  },
+  {
+   "id": "pt-c2-day01-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Com todo o respeito, isso não é bem o que ficou ____.",
+   "sentencePt": "Com todo o respeito, isso não é bem o que ficou ____.",
+   "choices": [
+    "corajosa",
+    "tranquilo",
+    "combinado",
+    "certeza"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day01",
+   "sourceSentenceId": "pt-c2-day01-s01",
+   "explanationAr": "«Com todo o respeito, isso não é bem o que ficou combinado.» — الكلمة الصحيحة هي «combinado»."
+  },
+  {
+   "id": "pt-c2-day01-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Digamos que a reunião foi ____, se produtiva for contar o tempo.",
+   "sentencePt": "Digamos que a reunião foi ____, se produtiva for contar o tempo.",
+   "choices": [
+    "tranquilo",
+    "produtiva",
+    "consulta",
+    "Ótimo"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day01",
+   "sourceSentenceId": "pt-c2-day01-s02",
+   "explanationAr": "«Digamos que a reunião foi produtiva, se produtiva for contar o tempo.» — الكلمة الصحيحة هي «produtiva»."
+  },
+  {
+   "id": "pt-c2-day02-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se o aviso tivesse chegado na segunda, eu teria mudado o cronograma.",
+   "sentencePt": "Se o aviso tivesse chegado na segunda, eu teria mudado o cronograma.",
+   "choices": [
+    "لو وصل الإشعار الاثنين، لكنت غيّرت الجدول.",
+    "لو كنت أعرف ما أعرفه اليوم، لكنت طلبت ذلك كتابةً.",
+    "لن تكون مشكلة لو حدثت مرة واحدة؛ المشكلة في النمط.",
+    "كنت أفضّل أن أخسر الموعد على أن أسلّم شيئاً لا يصمد."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day02",
+   "sourceSentenceId": "pt-c2-day02-s01",
+   "explanationAr": "«Se o aviso tivesse chegado na segunda, eu teria mudado o cronograma.» معناها «لو وصل الإشعار الاثنين، لكنت غيّرت الجدول.»."
+  },
+  {
+   "id": "pt-c2-day02-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Eu preferiria perder o prazo a entregar algo que não se sustenta.",
+   "sentencePt": "Eu preferiria perder o prazo a entregar algo que não se sustenta.",
+   "choices": [
+    "ما كنت سأفعلها هكذا، لكنني أفهم لماذا فعلتها.",
+    "لو كنت أعرف ما أعرفه اليوم، لكنت طلبت ذلك كتابةً.",
+    "لن تكون مشكلة لو حدثت مرة واحدة؛ المشكلة في النمط.",
+    "كنت أفضّل أن أخسر الموعد على أن أسلّم شيئاً لا يصمد."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day02",
+   "sourceSentenceId": "pt-c2-day02-s06",
+   "explanationAr": "«Eu preferiria perder o prazo a entregar algo que não se sustenta.» معناها «كنت أفضّل أن أخسر الموعد على أن أسلّم شيئاً لا يصمد.»."
+  },
+  {
+   "id": "pt-c2-day02-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Não teria problema se fosse só uma vez; o problema é o padrão.",
+   "sentencePt": "Não teria problema se fosse só uma vez; o problema é o padrão.",
+   "choices": [
+    "ما كنت سأفعلها هكذا، لكنني أفهم لماذا فعلتها.",
+    "لن تكون مشكلة لو حدثت مرة واحدة؛ المشكلة في النمط.",
+    "كنت أفضّل أن أخسر الموعد على أن أسلّم شيئاً لا يصمد.",
+    "لو كنت أعرف ما أعرفه اليوم، لكنت طلبت ذلك كتابةً."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day02",
+   "sourceSentenceId": "pt-c2-day02-s10",
+   "explanationAr": "«Não teria problema se fosse só uma vez; o problema é o padrão.» معناها «لن تكون مشكلة لو حدثت مرة واحدة؛ المشكلة في النمط.»."
+  },
+  {
+   "id": "pt-c2-day02-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Eu não faria assim, mas ____ por que você fez.",
+   "sentencePt": "Eu não faria assim, mas ____ por que você fez.",
+   "choices": [
+    "entendo",
+    "possível",
+    "revisar",
+    "semana"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day02",
+   "sourceSentenceId": "pt-c2-day02-s02",
+   "explanationAr": "«Eu não faria assim, mas entendo por que você fez.» — الكلمة الصحيحة هي «entendo»."
+  },
+  {
+   "id": "pt-c2-day02-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Seria ____ revisar isso antes de sexta?",
+   "sentencePt": "Seria ____ revisar isso antes de sexta?",
+   "choices": [
+    "Seria",
+    "possível",
+    "última",
+    "padrão"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day02",
+   "sourceSentenceId": "pt-c2-day02-s03",
+   "explanationAr": "«Seria possível revisar isso antes de sexta?» — الكلمة الصحيحة هي «possível»."
+  },
+  {
+   "id": "pt-c2-day03-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Isso não quer dizer que eu discorde; quer dizer que eu quero ver antes.",
+   "sentencePt": "Isso não quer dizer que eu discorde; quer dizer que eu quero ver antes.",
+   "choices": [
+    "مهما فهمتُ العجلة، فالطريق المختصر كلّف أسبوعين.",
+    "حتى لو كان القرار قرارك، فالخطر يبقى على الفريق.",
+    "هذا لا يعني أنني أعترض؛ يعني أنني أريد أن أرى قبل ذلك.",
+    "مهما كانت النتيجة، على العميل أن يسمع الرواية نفسها من الاثنين."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day03",
+   "sourceSentenceId": "pt-c2-day03-s06",
+   "explanationAr": "«Isso não quer dizer que eu discorde; quer dizer que eu quero ver antes.» معناها «هذا لا يعني أنني أعترض؛ يعني أنني أريد أن أرى قبل ذلك.»."
+  },
+  {
+   "id": "pt-c2-day03-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Por mais que eu entenda a pressa, o atalho custou duas semanas.",
+   "sentencePt": "Por mais que eu entenda a pressa, o atalho custou duas semanas.",
+   "choices": [
+    "حتى لو كان القرار قرارك، فالخطر يبقى على الفريق.",
+    "مهما كانت النتيجة، على العميل أن يسمع الرواية نفسها من الاثنين.",
+    "مهما فهمتُ العجلة، فالطريق المختصر كلّف أسبوعين.",
+    "هذا لا يعني أنني أعترض؛ يعني أنني أريد أن أرى قبل ذلك."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day03",
+   "sourceSentenceId": "pt-c2-day03-s01",
+   "explanationAr": "«Por mais que eu entenda a pressa, o atalho custou duas semanas.» معناها «مهما فهمتُ العجلة، فالطريق المختصر كلّف أسبوعين.»."
+  },
+  {
+   "id": "pt-c2-day03-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Dê no que der, o cliente precisa ouvir a mesma versão dos dois.",
+   "sentencePt": "Dê no que der, o cliente precisa ouvir a mesma versão dos dois.",
+   "choices": [
+    "هذا لا يعني أنني أعترض؛ يعني أنني أريد أن أرى قبل ذلك.",
+    "حتى لو كان القرار قرارك، فالخطر يبقى على الفريق.",
+    "مهما كانت النتيجة، على العميل أن يسمع الرواية نفسها من الاثنين.",
+    "مهما فهمتُ العجلة، فالطريق المختصر كلّف أسبوعين."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day03",
+   "sourceSentenceId": "pt-c2-day03-s09",
+   "explanationAr": "«Dê no que der, o cliente precisa ouvir a mesma versão dos dois.» معناها «مهما كانت النتيجة، على العميل أن يسمع الرواية نفسها من الاثنين.»."
+  },
+  {
+   "id": "pt-c2-day03-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ainda que o número esteja certo, a ____ dele está errada.",
+   "sentencePt": "Ainda que o número esteja certo, a ____ dele está errada.",
+   "choices": [
+    "custou",
+    "antes",
+    "leitura",
+    "errada"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day03",
+   "sourceSentenceId": "pt-c2-day03-s02",
+   "explanationAr": "«Ainda que o número esteja certo, a leitura dele está errada.» — الكلمة الصحيحة هي «leitura»."
+  },
+  {
+   "id": "pt-c2-day03-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Mesmo que a decisão seja sua, o risco fica com a ____.",
+   "sentencePt": "Mesmo que a decisão seja sua, o risco fica com a ____.",
+   "choices": [
+    "sexta",
+    "quero",
+    "equipe",
+    "mantenho"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day03",
+   "sourceSentenceId": "pt-c2-day03-s03",
+   "explanationAr": "«Mesmo que a decisão seja sua, o risco fica com a equipe.» — الكلمة الصحيحة هي «equipe»."
+  },
+  {
+   "id": "pt-c2-day04-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O cliente comentou que teria assinado se a cláusula estivesse na primeira página.",
+   "sentencePt": "O cliente comentou que teria assinado se a cláusula estivesse na primeira página.",
+   "choices": [
+    "علّق العميل بأنه كان سيوقّع لو كان البند في الصفحة الأولى.",
+    "بإيجاز ما قالوه: لم يقرّر أحد، والجميع عرف بعد ذلك.",
+    "بحسب قولها، وعد المورّد بالتسليم الخميس ولم يسلّم.",
+    "ردّت الإدارة بأنها لم تكن تعرف بالتأخير حتى الأسبوع الماضي."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day04",
+   "sourceSentenceId": "pt-c2-day04-s03",
+   "explanationAr": "«O cliente comentou que teria assinado se a cláusula estivesse na primeira página.» معناها «علّق العميل بأنه كان سيوقّع لو كان البند في الصفحة الأولى.»."
+  },
+  {
+   "id": "pt-c2-day04-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Resumindo o que eles disseram: ninguém decidiu, todos souberam depois.",
+   "sentencePt": "Resumindo o que eles disseram: ninguém decidiu, todos souberam depois.",
+   "choices": [
+    "بإيجاز ما قالوه: لم يقرّر أحد، والجميع عرف بعد ذلك.",
+    "ردّت الإدارة بأنها لم تكن تعرف بالتأخير حتى الأسبوع الماضي.",
+    "بحسب قولها، وعد المورّد بالتسليم الخميس ولم يسلّم.",
+    "علّق العميل بأنه كان سيوقّع لو كان البند في الصفحة الأولى."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day04",
+   "sourceSentenceId": "pt-c2-day04-s10",
+   "explanationAr": "«Resumindo o que eles disseram: ninguém decidiu, todos souberam depois.» معناها «بإيجاز ما قالوه: لم يقرّر أحد، والجميع عرف بعد ذلك.»."
+  },
+  {
+   "id": "pt-c2-day04-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Segundo ela, o fornecedor prometeu entregar na quinta e não entregou.",
+   "sentencePt": "Segundo ela, o fornecedor prometeu entregar na quinta e não entregou.",
+   "choices": [
+    "علّق العميل بأنه كان سيوقّع لو كان البند في الصفحة الأولى.",
+    "بإيجاز ما قالوه: لم يقرّر أحد، والجميع عرف بعد ذلك.",
+    "بحسب قولها، وعد المورّد بالتسليم الخميس ولم يسلّم.",
+    "ردّت الإدارة بأنها لم تكن تعرف بالتأخير حتى الأسبوع الماضي."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day04",
+   "sourceSentenceId": "pt-c2-day04-s05",
+   "explanationAr": "«Segundo ela, o fornecedor prometeu entregar na quinta e não entregou.» معناها «بحسب قولها، وعد المورّد بالتسليم الخميس ولم يسلّم.»."
+  },
+  {
+   "id": "pt-c2-day04-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ela disse que já tinha avisado, e eu não ____ o aviso.",
+   "sentencePt": "Ela disse que já tinha avisado, e eu não ____ o aviso.",
+   "choices": [
+    "antes",
+    "encontrei",
+    "aviso",
+    "diretoria"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day04",
+   "sourceSentenceId": "pt-c2-day04-s01",
+   "explanationAr": "«Ela disse que já tinha avisado, e eu não encontrei o aviso.» — الكلمة الصحيحة هي «encontrei»."
+  },
+  {
+   "id": "pt-c2-day04-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ele perguntou se a gente ia manter a data mesmo sem a ____.",
+   "sentencePt": "Ele perguntou se a gente ia manter a data mesmo sem a ____.",
+   "choices": [
+    "todos",
+    "teria",
+    "depois",
+    "assinatura"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day04",
+   "sourceSentenceId": "pt-c2-day04-s02",
+   "explanationAr": "«Ele perguntou se a gente ia manter a data mesmo sem a assinatura.» — الكلمة الصحيحة هي «assinatura»."
+  },
+  {
+   "id": "pt-c2-day05-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O atraso pode ser lido de duas formas, e as duas apontam para o mesmo setor.",
+   "sentencePt": "O atraso pode ser lido de duas formas, e as duas apontam para o mesmo setor.",
+   "choices": [
+    "الأمر ليس من فشل، بل أين مرّ الخطأ دون أن يُلحظ.",
+    "الوثيقة لا تقول من أذن، وهذا الغياب هو المشكلة.",
+    "يمكن قراءة التأخير بطريقتين، وكلتاهما تشير إلى القسم نفسه.",
+    "إن كانت المعلومة قد انتقلت، فقد انتقلت عبر طريق لم يره أحد."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day05",
+   "sourceSentenceId": "pt-c2-day05-s05",
+   "explanationAr": "«O atraso pode ser lido de duas formas, e as duas apontam para o mesmo setor.» معناها «يمكن قراءة التأخير بطريقتين، وكلتاهما تشير إلى القسم نفسه.»."
+  },
+  {
+   "id": "pt-c2-day05-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Não se trata de quem falhou, mas de onde a falha passou despercebida.",
+   "sentencePt": "Não se trata de quem falhou, mas de onde a falha passou despercebida.",
+   "choices": [
+    "إن كانت المعلومة قد انتقلت، فقد انتقلت عبر طريق لم يره أحد.",
+    "الأمر ليس من فشل، بل أين مرّ الخطأ دون أن يُلحظ.",
+    "الوثيقة لا تقول من أذن، وهذا الغياب هو المشكلة.",
+    "يمكن قراءة التأخير بطريقتين، وكلتاهما تشير إلى القسم نفسه."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day05",
+   "sourceSentenceId": "pt-c2-day05-s07",
+   "explanationAr": "«Não se trata de quem falhou, mas de onde a falha passou despercebida.» معناها «الأمر ليس من فشل، بل أين مرّ الخطأ دون أن يُلحظ.»."
+  },
+  {
+   "id": "pt-c2-day05-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Registre-se que a área técnica não foi ouvida antes da assinatura.",
+   "sentencePt": "Registre-se que a área técnica não foi ouvida antes da assinatura.",
+   "choices": [
+    "يُسجَّل أن القسم الفني لم يُستشَر قبل التوقيع.",
+    "يمكن قراءة التأخير بطريقتين، وكلتاهما تشير إلى القسم نفسه.",
+    "إن كانت المعلومة قد انتقلت، فقد انتقلت عبر طريق لم يره أحد.",
+    "الأمر ليس من فشل، بل أين مرّ الخطأ دون أن يُلحظ."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day05",
+   "sourceSentenceId": "pt-c2-day05-s08",
+   "explanationAr": "«Registre-se que a área técnica não foi ouvida antes da assinatura.» معناها «يُسجَّل أن القسم الفني لم يُستشَر قبل التوقيع.»."
+  },
+  {
+   "id": "pt-c2-day05-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ficou ____ que a aprovação saiu antes do parecer técnico.",
+   "sentencePt": "Ficou ____ que a aprovação saiu antes do parecer técnico.",
+   "choices": [
+    "caminho",
+    "feita",
+    "separar",
+    "registrado"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day05",
+   "sourceSentenceId": "pt-c2-day05-s01",
+   "explanationAr": "«Ficou registrado que a aprovação saiu antes do parecer técnico.» — الكلمة الصحيحة هي «registrado»."
+  },
+  {
+   "id": "pt-c2-day05-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Percebe-se, pelo e-mail, que ninguém foi ____.",
+   "sentencePt": "Percebe-se, pelo e-mail, que ninguém foi ____.",
+   "choices": [
+    "entre",
+    "antes",
+    "consultado",
+    "falha"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day05",
+   "sourceSentenceId": "pt-c2-day05-s02",
+   "explanationAr": "«Percebe-se, pelo e-mail, que ninguém foi consultado.» — الكلمة الصحيحة هي «consultado»."
+  },
+  {
+   "id": "pt-c2-day06-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Faz-se necessário um prazo adicional de dois dias úteis para a conferência.",
+   "sentencePt": "Faz-se necessário um prazo adicional de dois dias úteis para a conferência.",
+   "choices": [
+    "اختر الدرجة بحسب من سيقرأ، لا بحسب الموضوع.",
+    "يلزم مهلة إضافية مقدارها يومان لإتمام المراجعة.",
+    "لم يُوفَّق إلى إنجاز الإقفال في الموعد المحدد.",
+    "يمكن حلّ الأمر اليوم إن أعطيتني صلاحية الوصول."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day06",
+   "sourceSentenceId": "pt-c2-day06-s06",
+   "explanationAr": "«Faz-se necessário um prazo adicional de dois dias úteis para a conferência.» معناها «يلزم مهلة إضافية مقدارها يومان لإتمام المراجعة.»."
+  },
+  {
+   "id": "pt-c2-day06-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Precisamos de mais dois dias úteis para concluir a conferência.",
+   "sentencePt": "Precisamos de mais dois dias úteis para concluir a conferência.",
+   "choices": [
+    "لم يُوفَّق إلى إنجاز الإقفال في الموعد المحدد.",
+    "نحتاج يومي عمل إضافيين لإتمام المراجعة.",
+    "يمكن حلّ الأمر اليوم إن أعطيتني صلاحية الوصول.",
+    "اختر الدرجة بحسب من سيقرأ، لا بحسب الموضوع."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day06",
+   "sourceSentenceId": "pt-c2-day06-s05",
+   "explanationAr": "«Precisamos de mais dois dias úteis para concluir a conferência.» معناها «نحتاج يومي عمل إضافيين لإتمام المراجعة.»."
+  },
+  {
+   "id": "pt-c2-day06-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Escolha o registro pela pessoa que vai ler, não pelo assunto.",
+   "sentencePt": "Escolha o registro pela pessoa que vai ler, não pelo assunto.",
+   "choices": [
+    "لم يُوفَّق إلى إنجاز الإقفال في الموعد المحدد.",
+    "يمكن حلّ الأمر اليوم إن أعطيتني صلاحية الوصول.",
+    "يلزم مهلة إضافية مقدارها يومان لإتمام المراجعة.",
+    "اختر الدرجة بحسب من سيقرأ، لا بحسب الموضوع."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day06",
+   "sourceSentenceId": "pt-c2-day06-s10",
+   "explanationAr": "«Escolha o registro pela pessoa que vai ler, não pelo assunto.» معناها «اختر الدرجة بحسب من سيقرأ، لا بحسب الموضوع.»."
+  },
+  {
+   "id": "pt-c2-day06-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Olha, não deu para ____ o número a tempo.",
+   "sentencePt": "Olha, não deu para ____ o número a tempo.",
+   "choices": [
+    "fechar",
+    "solução",
+    "Precisamos",
+    "prazo"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day06",
+   "sourceSentenceId": "pt-c2-day06-s01",
+   "explanationAr": "«Olha, não deu para fechar o número a tempo.» — الكلمة الصحيحة هي «fechar»."
+  },
+  {
+   "id": "pt-c2-day06-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Não foi possível concluir o ____ dentro do prazo.",
+   "sentencePt": "Não foi possível concluir o ____ dentro do prazo.",
+   "choices": [
+    "fechamento",
+    "úteis",
+    "possível",
+    "tempo"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day06",
+   "sourceSentenceId": "pt-c2-day06-s02",
+   "explanationAr": "«Não foi possível concluir o fechamento dentro do prazo.» — الكلمة الصحيحة هي «fechamento»."
+  },
+  {
+   "id": "pt-c2-day07-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "No começo eu achava que era detalhe; depois de duas semanas, virou padrão.",
+   "sentencePt": "No começo eu achava que era detalhe; depois de duas semanas, virou padrão.",
+   "choices": [
+    "كان يتكلم بصوت منخفض، وهذا بالضبط ما جعل الجميع ينتبه.",
+    "كان الاجتماع يسير على ما يرام حتى فتح أحدهم موضوع الميزانية.",
+    "في البداية كنت أظن أنه تفصيل؛ وبعد أسبوعين صار نمطاً.",
+    "الجميع كان يعرف بالتأخير؛ ولم يكن أحد قد رأى البريد."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day07",
+   "sourceSentenceId": "pt-c2-day07-s06",
+   "explanationAr": "«No começo eu achava que era detalhe; depois de duas semanas, virou padrão.» معناها «في البداية كنت أظن أنه تفصيل؛ وبعد أسبوعين صار نمطاً.»."
+  },
+  {
+   "id": "pt-c2-day07-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ele falava baixo, e foi justamente isso que fez todos prestarem atenção.",
+   "sentencePt": "Ele falava baixo, e foi justamente isso que fez todos prestarem atenção.",
+   "choices": [
+    "كان يتكلم بصوت منخفض، وهذا بالضبط ما جعل الجميع ينتبه.",
+    "في البداية كنت أظن أنه تفصيل؛ وبعد أسبوعين صار نمطاً.",
+    "الجميع كان يعرف بالتأخير؛ ولم يكن أحد قد رأى البريد.",
+    "كان الاجتماع يسير على ما يرام حتى فتح أحدهم موضوع الميزانية."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day07",
+   "sourceSentenceId": "pt-c2-day07-s08",
+   "explanationAr": "«Ele falava baixo, e foi justamente isso que fez todos prestarem atenção.» معناها «كان يتكلم بصوت منخفض، وهذا بالضبط ما جعل الجميع ينتبه.»."
+  },
+  {
+   "id": "pt-c2-day07-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Enquanto a gente revisava o número, o cliente ligou duas vezes.",
+   "sentencePt": "Enquanto a gente revisava o número, o cliente ligou duas vezes.",
+   "choices": [
+    "في البداية كنت أظن أنه تفصيل؛ وبعد أسبوعين صار نمطاً.",
+    "بينما كنا نراجع الرقم، اتصل العميل مرتين.",
+    "كان الاجتماع يسير على ما يرام حتى فتح أحدهم موضوع الميزانية.",
+    "كان يتكلم بصوت منخفض، وهذا بالضبط ما جعل الجميع ينتبه."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day07",
+   "sourceSentenceId": "pt-c2-day07-s03",
+   "explanationAr": "«Enquanto a gente revisava o número, o cliente ligou duas vezes.» معناها «بينما كنا نراجع الرقم، اتصل العميل مرتين.»."
+  },
+  {
+   "id": "pt-c2-day07-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Eu estava na sala quando o ____ tocou.",
+   "sentencePt": "Eu estava na sala quando o ____ tocou.",
+   "choices": [
+    "telefone",
+    "gente",
+    "equipe",
+    "baixo"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day07",
+   "sourceSentenceId": "pt-c2-day07-s01",
+   "explanationAr": "«Eu estava na sala quando o telefone tocou.» — الكلمة الصحيحة هي «telefone»."
+  },
+  {
+   "id": "pt-c2-day07-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "A reunião corria bem até alguém abrir o assunto do ____.",
+   "sentencePt": "A reunião corria bem até alguém abrir o assunto do ____.",
+   "choices": [
+    "depois",
+    "tinha",
+    "orçamento",
+    "prestarem"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day07",
+   "sourceSentenceId": "pt-c2-day07-s02",
+   "explanationAr": "«A reunião corria bem até alguém abrir o assunto do orçamento.» — الكلمة الصحيحة هي «orçamento»."
+  },
+  {
+   "id": "pt-c2-day08-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Onde isso para? Essa é a pergunta que eu preciso responder antes.",
+   "sentencePt": "Onde isso para? Essa é a pergunta que eu preciso responder antes.",
+   "choices": [
+    "أين يتوقف هذا؟ هذا هو السؤال الذي عليّ الإجابة عنه أولاً.",
+    "إن أخذنا منطقك إلى نهايته، لن يوافق أحد على شيء بعد الآن.",
+    "يمكننا فعل ذلك، لكن علينا حينها كتابة القاعدة الجديدة.",
+    "إن أخذنا الأمر إلى حدّه، يصبح كل استثناء قاعدة."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day08",
+   "sourceSentenceId": "pt-c2-day08-s08",
+   "explanationAr": "«Onde isso para? Essa é a pergunta que eu preciso responder antes.» معناها «أين يتوقف هذا؟ هذا هو السؤال الذي عليّ الإجابة عنه أولاً.»."
+  },
+  {
+   "id": "pt-c2-day08-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Levando o seu raciocínio até o fim, ninguém mais aprova nada.",
+   "sentencePt": "Levando o seu raciocínio até o fim, ninguém mais aprova nada.",
+   "choices": [
+    "يمكننا فعل ذلك، لكن علينا حينها كتابة القاعدة الجديدة.",
+    "أين يتوقف هذا؟ هذا هو السؤال الذي عليّ الإجابة عنه أولاً.",
+    "إن أخذنا منطقك إلى نهايته، لن يوافق أحد على شيء بعد الآن.",
+    "إن أخذنا الأمر إلى حدّه، يصبح كل استثناء قاعدة."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day08",
+   "sourceSentenceId": "pt-c2-day08-s03",
+   "explanationAr": "«Levando o seu raciocínio até o fim, ninguém mais aprova nada.» معناها «إن أخذنا منطقك إلى نهايته، لن يوافق أحد على شيء بعد الآن.»."
+  },
+  {
+   "id": "pt-c2-day08-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Podemos até fazer, mas então temos de escrever a regra nova.",
+   "sentencePt": "Podemos até fazer, mas então temos de escrever a regra nova.",
+   "choices": [
+    "أين يتوقف هذا؟ هذا هو السؤال الذي عليّ الإجابة عنه أولاً.",
+    "إن أخذنا الأمر إلى حدّه، يصبح كل استثناء قاعدة.",
+    "إن أخذنا منطقك إلى نهايته، لن يوافق أحد على شيء بعد الآن.",
+    "يمكننا فعل ذلك، لكن علينا حينها كتابة القاعدة الجديدة."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day08",
+   "sourceSentenceId": "pt-c2-day08-s07",
+   "explanationAr": "«Podemos até fazer, mas então temos de escrever a regra nova.» معناها «يمكننا فعل ذلك، لكن علينا حينها كتابة القاعدة الجديدة.»."
+  },
+  {
+   "id": "pt-c2-day08-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Se ____ isso ao limite, cada exceção vira regra.",
+   "sentencePt": "Se ____ isso ao limite, cada exceção vira regra.",
+   "choices": [
+    "então",
+    "deixa",
+    "preocupa",
+    "levarmos"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day08",
+   "sourceSentenceId": "pt-c2-day08-s01",
+   "explanationAr": "«Se levarmos isso ao limite, cada exceção vira regra.» — الكلمة الصحيحة هي «levarmos»."
+  },
+  {
+   "id": "pt-c2-day08-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "____ isso uma vez abre espaço para aceitar duas.",
+   "sentencePt": "____ isso uma vez abre espaço para aceitar duas.",
+   "choices": [
+    "desastre",
+    "pergunta",
+    "preciso",
+    "Aceitar"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day08",
+   "sourceSentenceId": "pt-c2-day08-s02",
+   "explanationAr": "«Aceitar isso uma vez abre espaço para aceitar duas.» — الكلمة الصحيحة هي «Aceitar»."
+  },
+  {
+   "id": "pt-c2-day09-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "No entanto, ninguém quer ser o primeiro a dizer isso em voz alta.",
+   "sentencePt": "No entanto, ninguém quer ser o primeiro a dizer isso em voz alta.",
+   "choices": [
+    "غير أن أحداً لم يتفق مع العميل على هذا الموعد.",
+    "هذا صحيح في المتوسط وخاطئ في كل حالة على حدة.",
+    "غير أن لا أحد يريد أن يكون أول من يقول ذلك بصوت عالٍ.",
+    "فلنقل إن الفريق أبلغ؛ فالإشعار موجود في مكان ما."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day09",
+   "sourceSentenceId": "pt-c2-day09-s08",
+   "explanationAr": "«No entanto, ninguém quer ser o primeiro a dizer isso em voz alta.» معناها «غير أن لا أحد يريد أن يكون أول من يقول ذلك بصوت عالٍ.»."
+  },
+  {
+   "id": "pt-c2-day09-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O número está certo; o que ele prova, no entanto, é outra coisa.",
+   "sentencePt": "O número está certo; o que ele prova, no entanto, é outra coisa.",
+   "choices": [
+    "الرقم صحيح؛ لكن ما يثبته شيء آخر.",
+    "غير أن لا أحد يريد أن يكون أول من يقول ذلك بصوت عالٍ.",
+    "فلنقل إن الفريق أبلغ؛ فالإشعار موجود في مكان ما.",
+    "غير أن أحداً لم يتفق مع العميل على هذا الموعد."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day09",
+   "sourceSentenceId": "pt-c2-day09-s01",
+   "explanationAr": "«O número está certo; o que ele prova, no entanto, é outra coisa.» معناها «الرقم صحيح؛ لكن ما يثبته شيء آخر.»."
+  },
+  {
+   "id": "pt-c2-day09-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O contraste não é para enfeitar; é para mostrar onde dói.",
+   "sentencePt": "O contraste não é para enfeitar; é para mostrar onde dói.",
+   "choices": [
+    "غير أن أحداً لم يتفق مع العميل على هذا الموعد.",
+    "فلنقل إن الفريق أبلغ؛ فالإشعار موجود في مكان ما.",
+    "التضاد ليس للزينة؛ بل لبيان موضع الألم.",
+    "غير أن لا أحد يريد أن يكون أول من يقول ذلك بصوت عالٍ."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day09",
+   "sourceSentenceId": "pt-c2-day09-s10",
+   "explanationAr": "«O contraste não é para enfeitar; é para mostrar onde dói.» معناها «التضاد ليس للزينة؛ بل لبيان موضع الألم.»."
+  },
+  {
+   "id": "pt-c2-day09-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Só que ninguém ____ com o cliente esse prazo.",
+   "sentencePt": "Só que ninguém ____ com o cliente esse prazo.",
+   "choices": [
+    "combinou",
+    "média",
+    "prova",
+    "outro"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day09",
+   "sourceSentenceId": "pt-c2-day09-s02",
+   "explanationAr": "«Só que ninguém combinou com o cliente esse prazo.» — الكلمة الصحيحة هي «combinou»."
+  },
+  {
+   "id": "pt-c2-day09-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ora, se a equipe avisou, o ____ existe em algum lugar.",
+   "sentencePt": "Ora, se a equipe avisou, o ____ existe em algum lugar.",
+   "choices": [
+    "prova",
+    "outro",
+    "dizer",
+    "aviso"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day09",
+   "sourceSentenceId": "pt-c2-day09-s03",
+   "explanationAr": "«Ora, se a equipe avisou, o aviso existe em algum lugar.» — الكلمة الصحيحة هي «aviso»."
+  },
+  {
+   "id": "pt-c2-day10-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ele é direto, não grosseiro; a diferença está em quem ele poupa.",
+   "sentencePt": "Ele é direto, não grosseiro; a diferença está em quem ele poupa.",
+   "choices": [
+    "لم يكن خطأً؛ بل خياراً اتُّخذ بعجلة.",
+    "ليس عاجلاً؛ بل مهم، ونحن نخلط بين الاثنين.",
+    "إنه مباشر لا فظّ؛ والفرق فيمن يُبقيه في الحساب.",
+    "الرخيص والاقتصادي ليسا مترادفين حين يكون الخطر عليك."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day10",
+   "sourceSentenceId": "pt-c2-day10-s09",
+   "explanationAr": "«Ele é direto, não grosseiro; a diferença está em quem ele poupa.» معناها «إنه مباشر لا فظّ؛ والفرق فيمن يُبقيه في الحساب.»."
+  },
+  {
+   "id": "pt-c2-day10-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Barato e económico não são sinônimos quando o risco é seu.",
+   "sentencePt": "Barato e económico não são sinônimos quando o risco é seu.",
+   "choices": [
+    "الرخيص والاقتصادي ليسا مترادفين حين يكون الخطر عليك.",
+    "ليس عاجلاً؛ بل مهم، ونحن نخلط بين الاثنين.",
+    "لم يكن خطأً؛ بل خياراً اتُّخذ بعجلة.",
+    "إنه مباشر لا فظّ؛ والفرق فيمن يُبقيه في الحساب."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day10",
+   "sourceSentenceId": "pt-c2-day10-s08",
+   "explanationAr": "«Barato e económico não são sinônimos quando o risco é seu.» معناها «الرخيص والاقتصادي ليسا مترادفين حين يكون الخطر عليك.»."
+  },
+  {
+   "id": "pt-c2-day10-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Não é urgente; é importante, e a gente confunde as duas.",
+   "sentencePt": "Não é urgente; é importante, e a gente confunde as duas.",
+   "choices": [
+    "ليس عاجلاً؛ بل مهم، ونحن نخلط بين الاثنين.",
+    "إنه مباشر لا فظّ؛ والفرق فيمن يُبقيه في الحساب.",
+    "الرخيص والاقتصادي ليسا مترادفين حين يكون الخطر عليك.",
+    "لم يكن خطأً؛ بل خياراً اتُّخذ بعجلة."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day10",
+   "sourceSentenceId": "pt-c2-day10-s05",
+   "explanationAr": "«Não é urgente; é importante, e a gente confunde as duas.» معناها «ليس عاجلاً؛ بل مهم، ونحن نخلط بين الاثنين.»."
+  },
+  {
+   "id": "pt-c2-day10-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Não foi um erro; foi uma ____ feita com pressa.",
+   "sentencePt": "Não foi um erro; foi uma ____ feita com pressa.",
+   "choices": [
+    "poupa",
+    "sinônimos",
+    "omitiu",
+    "escolha"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day10",
+   "sourceSentenceId": "pt-c2-day10-s01",
+   "explanationAr": "«Não foi um erro; foi uma escolha feita com pressa.» — الكلمة الصحيحة هي «escolha»."
+  },
+  {
+   "id": "pt-c2-day10-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Atraso não é o mesmo que ____.",
+   "sentencePt": "Atraso não é o mesmo que ____.",
+   "choices": [
+    "confunde",
+    "descumprimento",
+    "Barato",
+    "certa"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day10",
+   "sourceSentenceId": "pt-c2-day10-s02",
+   "explanationAr": "«Atraso não é o mesmo que descumprimento.» — الكلمة الصحيحة هي «descumprimento»."
+  },
+  {
+   "id": "pt-c2-day11-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Dizer que não sabe, com precisão, vale mais que um palpite confiante.",
+   "sentencePt": "Dizer que não sabe, com precisão, vale mais que um palpite confiante.",
+   "choices": [
+    "إلى أن يثبت العكس، الرقم المعتمد هو رقم النظام.",
+    "إن لم تخنّي الذاكرة، كان في الغرفة ثلاثة أشخاص.",
+    "قول «لا أعرف» بدقة أثمن من تخمين واثق.",
+    "كل شيء يدفع إلى الاعتقاد بأن القرار كان قد اتُّخذ."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day11",
+   "sourceSentenceId": "pt-c2-day11-s10",
+   "explanationAr": "«Dizer que não sabe, com precisão, vale mais que um palpite confiante.» معناها «قول «لا أعرف» بدقة أثمن من تخمين واثق.»."
+  },
+  {
+   "id": "pt-c2-day11-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Até prova em contrário, o número que vale é o do sistema.",
+   "sentencePt": "Até prova em contrário, o número que vale é o do sistema.",
+   "choices": [
+    "إن لم تخنّي الذاكرة، كان في الغرفة ثلاثة أشخاص.",
+    "إلى أن يثبت العكس، الرقم المعتمد هو رقم النظام.",
+    "كل شيء يدفع إلى الاعتقاد بأن القرار كان قد اتُّخذ.",
+    "إن لم أكن مخطئاً، خرج البند في النسخة الثانية."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day11",
+   "sourceSentenceId": "pt-c2-day11-s07",
+   "explanationAr": "«Até prova em contrário, o número que vale é o do sistema.» معناها «إلى أن يثبت العكس، الرقم المعتمد هو رقم النظام.»."
+  },
+  {
+   "id": "pt-c2-day11-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ao que tudo indica, o prazo foi combinado por telefone.",
+   "sentencePt": "Ao que tudo indica, o prazo foi combinado por telefone.",
+   "choices": [
+    "بحسب كل المؤشرات، اتُّفق على الموعد هاتفياً.",
+    "كل شيء يدفع إلى الاعتقاد بأن القرار كان قد اتُّخذ.",
+    "إلى أن يثبت العكس، الرقم المعتمد هو رقم النظام.",
+    "إن لم تخنّي الذاكرة، كان في الغرفة ثلاثة أشخاص."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day11",
+   "sourceSentenceId": "pt-c2-day11-s01",
+   "explanationAr": "«Ao que tudo indica, o prazo foi combinado por telefone.» معناها «بحسب كل المؤشرات، اتُّفق على الموعد هاتفياً.»."
+  },
+  {
+   "id": "pt-c2-day11-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Salvo engano, a cláusula saiu na segunda ____.",
+   "sentencePt": "Salvo engano, a cláusula saiu na segunda ____.",
+   "choices": [
+    "assunto",
+    "versão",
+    "tomada",
+    "suspeitar"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day11",
+   "sourceSentenceId": "pt-c2-day11-s02",
+   "explanationAr": "«Salvo engano, a cláusula saiu na segunda versão.» — الكلمة الصحيحة هي «versão»."
+  },
+  {
+   "id": "pt-c2-day11-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Se não me falha a ____, você estava naquela reunião.",
+   "sentencePt": "Se não me falha a ____, você estava naquela reunião.",
+   "choices": [
+    "suspeitar",
+    "pessoas",
+    "palpite",
+    "memória"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day11",
+   "sourceSentenceId": "pt-c2-day11-s03",
+   "explanationAr": "«Se não me falha a memória, você estava naquela reunião.» — الكلمة الصحيحة هي «memória»."
+  },
+  {
+   "id": "pt-c2-day12-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Uma hora é o que eu preciso. A decisão continua sendo minha, mas agora ela tem dono e tem prazo.",
+   "sentencePt": "Uma hora é o que eu preciso. A decisão continua sendo minha, mas agora ela tem dono e tem prazo.",
+   "choices": [
+    "وشيء آخر: في المرة القادمة تأتي الاستشارة أولاً، حتى لو ضاق الموعد.",
+    "هذا ما أريده. التصحيح بصوت عالٍ في الغرفة أرخص من التصحيح همساً.",
+    "القرار اتُّخذ بالفعل، وأنا لم أُستشَر. هذه ليست تفصيلة إجرائية.",
+    "ساعة هي ما أحتاجه. القرار يبقى قراري، لكن له الآن مسؤول وموعد."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day12",
+   "sourceSentenceId": "pt-c2-day12-s30",
+   "explanationAr": "«Uma hora é o que eu preciso. A decisão continua sendo minha, mas agora ela tem dono e tem prazo.» معناها «ساعة هي ما أحتاجه. القرار يبقى قراري، لكن له الآن مسؤول وموعد.»."
+  },
+  {
+   "id": "pt-c2-day12-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Entra, mas com um limite: não vou tirar da equipe para cobrir decisão tomada sem mim.",
+   "sentencePt": "Entra, mas com um limite: não vou tirar da equipe para cobrir decisão tomada sem mim.",
+   "choices": [
+    "هذا ما أريده. التصحيح بصوت عالٍ في الغرفة أرخص من التصحيح همساً.",
+    "تدخل، لكن بحدّ: لن آخذ من الفريق لتغطية قرار اتُّخذ دوني.",
+    "القرار اتُّخذ بالفعل، وأنا لم أُستشَر. هذه ليست تفصيلة إجرائية.",
+    "وشيء آخر: في المرة القادمة تأتي الاستشارة أولاً، حتى لو ضاق الموعد."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day12",
+   "sourceSentenceId": "pt-c2-day12-s10",
+   "explanationAr": "«Entra, mas com um limite: não vou tirar da equipe para cobrir decisão tomada sem mim.» معناها «تدخل، لكن بحدّ: لن آخذ من الفريق لتغطية قرار اتُّخذ دوني.»."
+  },
+  {
+   "id": "pt-c2-day12-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A decisão já foi tomada, e eu não fui consultado. Isso não é um detalhe de processo.",
+   "sentencePt": "A decisão já foi tomada, e eu não fui consultado. Isso não é um detalhe de processo.",
+   "choices": [
+    "يُسجَّل أين؟ لأن صندوق الطوارئ له سابقة في أن يصبح نفقة جارية.",
+    "هذا ما أريده. التصحيح بصوت عالٍ في الغرفة أرخص من التصحيح همساً.",
+    "القرار اتُّخذ بالفعل، وأنا لم أُستشَر. هذه ليست تفصيلة إجرائية.",
+    "وشيء آخر: في المرة القادمة تأتي الاستشارة أولاً، حتى لو ضاق الموعد."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day12",
+   "sourceSentenceId": "pt-c2-day12-s01",
+   "explanationAr": "«A decisão já foi tomada, e eu não fui consultado. Isso não é um detalhe de processo.» معناها «القرار اتُّخذ بالفعل، وأنا لم أُستشَر. هذه ليست تفصيلة إجرائية.»."
+  },
+  {
+   "id": "pt-c2-day12-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Você não foi ____, é verdade. O prazo não esperava a consulta.",
+   "sentencePt": "Você não foi ____, é verdade. O prazo não esperava a consulta.",
+   "choices": [
+    "Correção",
+    "consultado",
+    "Então",
+    "próxima"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day12",
+   "sourceSentenceId": "pt-c2-day12-s02",
+   "explanationAr": "«Você não foi consultado, é verdade. O prazo não esperava a consulta.» — الكلمة الصحيحة هي «consultado»."
+  },
+  {
+   "id": "pt-c2-day12-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Então me diga em que prazo eu consigo ____ alguma coisa.",
+   "sentencePt": "Então me diga em que prazo eu consigo ____ alguma coisa.",
+   "choices": [
+    "escrita",
+    "Quero",
+    "responde",
+    "influenciar"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day12",
+   "sourceSentenceId": "pt-c2-day12-s03",
+   "explanationAr": "«Então me diga em que prazo eu consigo influenciar alguma coisa.» — الكلمة الصحيحة هي «influenciar»."
+  },
+  {
+   "id": "pt-c2-day13-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Pergunta boa abre; pergunta enviesada só confirma o que já se pensava.",
+   "sentencePt": "Pergunta boa abre; pergunta enviesada só confirma o que já se pensava.",
+   "choices": [
+    "السؤال الجيد يفتح؛ والسؤال الموجَّه يؤكد فقط ما كان في الذهن.",
+    "هل هناك شيء لم أسأل عنه وكان عليّ أن أسأل؟",
+    "لو وصلت قبل عشر دقائق، ما الذي كان سيتغيّر؟",
+    "ساعدني على الفهم: ما الذي أوصلك إلى هذا الاستنتاج؟"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day13",
+   "sourceSentenceId": "pt-c2-day13-s10",
+   "explanationAr": "«Pergunta boa abre; pergunta enviesada só confirma o que já se pensava.» معناها «السؤال الجيد يفتح؛ والسؤال الموجَّه يؤكد فقط ما كان في الذهن.»."
+  },
+  {
+   "id": "pt-c2-day13-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se eu tivesse chegado dez minutos antes, o que mudaria?",
+   "sentencePt": "Se eu tivesse chegado dez minutos antes, o que mudaria?",
+   "choices": [
+    "السؤال الجيد يفتح؛ والسؤال الموجَّه يؤكد فقط ما كان في الذهن.",
+    "لو وصلت قبل عشر دقائق، ما الذي كان سيتغيّر؟",
+    "هل هناك شيء لم أسأل عنه وكان عليّ أن أسأل؟",
+    "ساعدني على الفهم: ما الذي أوصلك إلى هذا الاستنتاج؟"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day13",
+   "sourceSentenceId": "pt-c2-day13-s04",
+   "explanationAr": "«Se eu tivesse chegado dez minutos antes, o que mudaria?» معناها «لو وصلت قبل عشر دقائق، ما الذي كان سيتغيّر؟»."
+  },
+  {
+   "id": "pt-c2-day13-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Me ajuda a entender o que te levou a essa conclusão.",
+   "sentencePt": "Me ajuda a entender o que te levou a essa conclusão.",
+   "choices": [
+    "هل هناك شيء لم أسأل عنه وكان عليّ أن أسأل؟",
+    "لو وصلت قبل عشر دقائق، ما الذي كان سيتغيّر؟",
+    "السؤال الجيد يفتح؛ والسؤال الموجَّه يؤكد فقط ما كان في الذهن.",
+    "ساعدني على الفهم: ما الذي أوصلك إلى هذا الاستنتاج؟"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day13",
+   "sourceSentenceId": "pt-c2-day13-s01",
+   "explanationAr": "«Me ajuda a entender o que te levou a essa conclusão.» معناها «ساعدني على الفهم: ما الذي أوصلك إلى هذا الاستنتاج؟»."
+  },
+  {
+   "id": "pt-c2-day13-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "O que eu ____ ter visto e não vi?",
+   "sentencePt": "O que eu ____ ter visto e não vi?",
+   "choices": [
+    "alguma",
+    "deveria",
+    "discordo",
+    "porque"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day13",
+   "sourceSentenceId": "pt-c2-day13-s03",
+   "explanationAr": "«O que eu deveria ter visto e não vi?» — الكلمة الصحيحة هي «deveria»."
+  },
+  {
+   "id": "pt-c2-day13-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Em que ponto da ____ isso ficou claro para você?",
+   "sentencePt": "Em que ponto da ____ isso ficou claro para você?",
+   "choices": [
+    "conversa",
+    "sincera",
+    "quero",
+    "diferente"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day13",
+   "sourceSentenceId": "pt-c2-day13-s05",
+   "explanationAr": "«Em que ponto da conversa isso ficou claro para você?» — الكلمة الصحيحة هي «conversa»."
+  },
+  {
+   "id": "pt-c2-day14-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Uma piada bem colocada baixa a tensão; uma piada mal colocada cria um inimigo educado.",
+   "sentencePt": "Uma piada bem colocada baixa a tensão; uma piada mal colocada cria um inimigo educado.",
+   "choices": [
+    "النكتة في موضعها تخفّض التوتر؛ والنكتة في غير موضعها تصنع عدواً مهذباً.",
+    "السخرية تنفع مع من يثق بك؛ ومع من لا يثق، تُحتسب بفائدة.",
+    "أستخدم الفكاهة لأقول ما لا أستطيع قوله في المحضر.",
+    "أنا لا أضحك من المشكلة؛ أضحك من الطريقة التي وصلنا بها إليها."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day14",
+   "sourceSentenceId": "pt-c2-day14-s07",
+   "explanationAr": "«Uma piada bem colocada baixa a tensão; uma piada mal colocada cria um inimigo educado.» معناها «النكتة في موضعها تخفّض التوتر؛ والنكتة في غير موضعها تصنع عدواً مهذباً.»."
+  },
+  {
+   "id": "pt-c2-day14-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A ironia funciona com quem já confia em você; com quem não confia, ela cobra juros.",
+   "sentencePt": "A ironia funciona com quem já confia em você; com quem não confia, ela cobra juros.",
+   "choices": [
+    "السخرية تنفع مع من يثق بك؛ ومع من لا يثق، تُحتسب بفائدة.",
+    "النكتة في موضعها تخفّض التوتر؛ والنكتة في غير موضعها تصنع عدواً مهذباً.",
+    "أستخدم الفكاهة لأقول ما لا أستطيع قوله في المحضر.",
+    "أنا لا أضحك من المشكلة؛ أضحك من الطريقة التي وصلنا بها إليها."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day14",
+   "sourceSentenceId": "pt-c2-day14-s01",
+   "explanationAr": "«A ironia funciona com quem já confia em você; com quem não confia, ela cobra juros.» معناها «السخرية تنفع مع من يثق بك؛ ومع من لا يثق، تُحتسب بفائدة.»."
+  },
+  {
+   "id": "pt-c2-day14-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Não estou rindo do problema; estou rindo do jeito como chegamos nele.",
+   "sentencePt": "Não estou rindo do problema; estou rindo do jeito como chegamos nele.",
+   "choices": [
+    "أنا لا أضحك من المشكلة؛ أضحك من الطريقة التي وصلنا بها إليها.",
+    "أستخدم الفكاهة لأقول ما لا أستطيع قوله في المحضر.",
+    "النكتة في موضعها تخفّض التوتر؛ والنكتة في غير موضعها تصنع عدواً مهذباً.",
+    "السخرية تنفع مع من يثق بك؛ ومع من لا يثق، تُحتسب بفائدة."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day14",
+   "sourceSentenceId": "pt-c2-day14-s08",
+   "explanationAr": "«Não estou rindo do problema; estou rindo do jeito como chegamos nele.» معناها «أنا لا أضحك من المشكلة؛ أضحك من الطريقة التي وصلنا بها إليها.»."
+  },
+  {
+   "id": "pt-c2-day14-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ótimo, mais uma reunião: não é elogio, e todo mundo ____.",
+   "sentencePt": "Ótimo, mais uma reunião: não é elogio, e todo mundo ____.",
+   "choices": [
+    "serve",
+    "entendeu",
+    "funciona",
+    "nunca"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day14",
+   "sourceSentenceId": "pt-c2-day14-s02",
+   "explanationAr": "«Ótimo, mais uma reunião: não é elogio, e todo mundo entendeu.» — الكلمة الصحيحة هي «entendeu»."
+  },
+  {
+   "id": "pt-c2-day14-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Se você precisa ____ a piada, ela já custou caro.",
+   "sentencePt": "Se você precisa ____ a piada, ela já custou caro.",
+   "choices": [
+    "funciona",
+    "jeito",
+    "posso",
+    "explicar"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day14",
+   "sourceSentenceId": "pt-c2-day14-s03",
+   "explanationAr": "«Se você precisa explicar a piada, ela já custou caro.» — الكلمة الصحيحة هي «explicar»."
+  },
+  {
+   "id": "pt-c2-day15-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Você pode me contar o que aconteceu, sem se preocupar com quem vai levar a culpa?",
+   "sentencePt": "Você pode me contar o que aconteceu, sem se preocupar com quem vai levar a culpa?",
+   "choices": [
+    "السؤال الجيد أصعب من الاتهام الجيد، وعائده أكبر بكثير.",
+    "السؤال الصحيح يُخرج الشخص من قفص الاتهام دون أن يرفع الموضوع عن الطاولة.",
+    "هل يمكنك أن تحكي ما حدث دون أن تقلق من سيحمل اللوم؟",
+    "«لم تُبلغ» تصبح: الإشعار لم يصل إليّ، فكيف يصل عادةً؟"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day15",
+   "sourceSentenceId": "pt-c2-day15-s09",
+   "explanationAr": "«Você pode me contar o que aconteceu, sem se preocupar com quem vai levar a culpa?» معناها «هل يمكنك أن تحكي ما حدث دون أن تقلق من سيحمل اللوم؟»."
+  },
+  {
+   "id": "pt-c2-day15-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Em vez de dizer que foi descuido, pergunto o que estava na mão de quem executou.",
+   "sentencePt": "Em vez de dizer que foi descuido, pergunto o que estava na mão de quem executou.",
+   "choices": [
+    "بدل القول بأنه إهمال، أسأل عمّا كان في يد من نفّذ.",
+    "السؤال الجيد أصعب من الاتهام الجيد، وعائده أكبر بكثير.",
+    "السؤال الصحيح يُخرج الشخص من قفص الاتهام دون أن يرفع الموضوع عن الطاولة.",
+    "«لم تُبلغ» تصبح: الإشعار لم يصل إليّ، فكيف يصل عادةً؟"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day15",
+   "sourceSentenceId": "pt-c2-day15-s02",
+   "explanationAr": "«Em vez de dizer que foi descuido, pergunto o que estava na mão de quem executou.» معناها «بدل القول بأنه إهمال، أسأل عمّا كان في يد من نفّذ.»."
+  },
+  {
+   "id": "pt-c2-day15-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A pergunta certa tira a pessoa do banco dos réus sem tirar o assunto da mesa.",
+   "sentencePt": "A pergunta certa tira a pessoa do banco dos réus sem tirar o assunto da mesa.",
+   "choices": [
+    "«لم تُبلغ» تصبح: الإشعار لم يصل إليّ، فكيف يصل عادةً؟",
+    "السؤال الجيد أصعب من الاتهام الجيد، وعائده أكبر بكثير.",
+    "السؤال الصحيح يُخرج الشخص من قفص الاتهام دون أن يرفع الموضوع عن الطاولة.",
+    "أعدت صياغة السؤال ثلاث مرات حتى صار قابلاً للإجابة."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day15",
+   "sourceSentenceId": "pt-c2-day15-s08",
+   "explanationAr": "«A pergunta certa tira a pessoa do banco dos réus sem tirar o assunto da mesa.» معناها «السؤال الصحيح يُخرج الشخص من قفص الاتهام دون أن يرفع الموضوع عن الطاولة.»."
+  },
+  {
+   "id": "pt-c2-day15-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Você não avisou vira: o aviso não chegou até mim, como ele costuma ____?",
+   "sentencePt": "Você não avisou vira: o aviso não chegou até mim, como ele costuma ____?",
+   "choices": [
+    "culpado",
+    "assunto",
+    "chegar",
+    "parou"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day15",
+   "sourceSentenceId": "pt-c2-day15-s01",
+   "explanationAr": "«Você não avisou vira: o aviso não chegou até mim, como ele costuma chegar?» — الكلمة الصحيحة هي «chegar»."
+  },
+  {
+   "id": "pt-c2-day15-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "A ____ procura culpado; a pergunta procura o caminho.",
+   "sentencePt": "A ____ procura culpado; a pergunta procura o caminho.",
+   "choices": [
+    "dizer",
+    "acusação",
+    "ficar",
+    "mostra"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day15",
+   "sourceSentenceId": "pt-c2-day15-s03",
+   "explanationAr": "«A acusação procura culpado; a pergunta procura o caminho.» — الكلمة الصحيحة هي «acusação»."
+  },
+  {
+   "id": "pt-c2-day16-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Cinco frases explicam o processo; a sexta teria que explicar por que ele continua assim.",
+   "sentencePt": "Cinco frases explicam o processo; a sexta teria que explicar por que ele continua assim.",
+   "choices": [
+    "خمس جمل تشرح الإجراء؛ والجملة السادسة كان عليها أن تشرح لماذا بقي كذلك.",
+    "موضع الألم ليس في الخطوة الثالثة، بل في الانتقال بين الثالثة والرابعة.",
+    "ثانياً، يذهب الطلب إلى القسم الفني، الذي يردّ في غضون يومين.",
+    "ثالثاً، يعود الرد مع الكلفة، وحينها ينتظر الطلب الموافقة."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day16",
+   "sourceSentenceId": "pt-c2-day16-s09",
+   "explanationAr": "«Cinco frases explicam o processo; a sexta teria que explicar por que ele continua assim.» معناها «خمس جمل تشرح الإجراء؛ والجملة السادسة كان عليها أن تشرح لماذا بقي كذلك.»."
+  },
+  {
+   "id": "pt-c2-day16-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se eu tivesse que resumir em uma frase: o processo funciona, a comunicação não.",
+   "sentencePt": "Se eu tivesse que resumir em uma frase: o processo funciona, a comunicação não.",
+   "choices": [
+    "لو كان عليّ أن ألخّص في جملة: الإجراء يعمل، والتواصل لا.",
+    "خمس جمل تشرح الإجراء؛ والجملة السادسة كان عليها أن تشرح لماذا بقي كذلك.",
+    "ثانياً، يذهب الطلب إلى القسم الفني، الذي يردّ في غضون يومين.",
+    "موضع الألم ليس في الخطوة الثالثة، بل في الانتقال بين الثالثة والرابعة."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day16",
+   "sourceSentenceId": "pt-c2-day16-s06",
+   "explanationAr": "«Se eu tivesse que resumir em uma frase: o processo funciona, a comunicação não.» معناها «لو كان عليّ أن ألخّص في جملة: الإجراء يعمل، والتواصل لا.»."
+  },
+  {
+   "id": "pt-c2-day16-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se você não consegue explicar em cinco frases, ainda não entendeu o processo.",
+   "sentencePt": "Se você não consegue explicar em cinco frases, ainda não entendeu o processo.",
+   "choices": [
+    "إن لم تستطع الشرح في خمس جمل، فأنت لم تفهم الإجراء بعد.",
+    "خمس جمل تشرح الإجراء؛ والجملة السادسة كان عليها أن تشرح لماذا بقي كذلك.",
+    "ثانياً، يذهب الطلب إلى القسم الفني، الذي يردّ في غضون يومين.",
+    "موضع الألم ليس في الخطوة الثالثة، بل في الانتقال بين الثالثة والرابعة."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day16",
+   "sourceSentenceId": "pt-c2-day16-s10",
+   "explanationAr": "«Se você não consegue explicar em cinco frases, ainda não entendeu o processo.» معناها «إن لم تستطع الشرح في خمس جمل، فأنت لم تفهم الإجراء بعد.»."
+  },
+  {
+   "id": "pt-c2-day16-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Primeiro, o pedido entra e é ____ por uma pessoa só.",
+   "sentencePt": "Primeiro, o pedido entra e é ____ por uma pessoa só.",
+   "choices": [
+    "conferido",
+    "entendeu",
+    "custo",
+    "pedido"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day16",
+   "sourceSentenceId": "pt-c2-day16-s01",
+   "explanationAr": "«Primeiro, o pedido entra e é conferido por uma pessoa só.» — الكلمة الصحيحة هي «conferido»."
+  },
+  {
+   "id": "pt-c2-day16-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Segundo, o pedido vai para a área ____, que responde em até dois dias.",
+   "sentencePt": "Segundo, o pedido vai para a área ____, que responde em até dois dias.",
+   "choices": [
+    "técnica",
+    "expira",
+    "frase",
+    "próximo"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day16",
+   "sourceSentenceId": "pt-c2-day16-s02",
+   "explanationAr": "«Segundo, o pedido vai para a área técnica, que responde em até dois dias.» — الكلمة الصحيحة هي «técnica»."
+  },
+  {
+   "id": "pt-c2-day17-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Aceito o argumento e mantenho a posição, e as duas coisas cabem na mesma frase.",
+   "sentencePt": "Aceito o argumento e mantenho a posição, e as duas coisas cabem na mesma frase.",
+   "choices": [
+    "أقبل الحجة وأُبقي الموقف، والأمران يتسعان لجملة واحدة.",
+    "الثبات دون خشونة يُتعلّم في اختيار الكلمات، لا في رفع الصوت.",
+    "هذا ليس رفضاً؛ بل تسلسل: أولاً هذا، ثم ذاك.",
+    "إن قلت نعم الآن، فإني أكذب عليك بعد أسبوعين."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day17",
+   "sourceSentenceId": "pt-c2-day17-s02",
+   "explanationAr": "«Aceito o argumento e mantenho a posição, e as duas coisas cabem na mesma frase.» معناها «أقبل الحجة وأُبقي الموقف، والأمران يتسعان لجملة واحدة.»."
+  },
+  {
+   "id": "pt-c2-day17-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Firmeza sem aspereza se aprende na escolha das palavras, não no volume.",
+   "sentencePt": "Firmeza sem aspereza se aprende na escolha das palavras, não no volume.",
+   "choices": [
+    "إن قلت نعم الآن، فإني أكذب عليك بعد أسبوعين.",
+    "هذا ليس رفضاً؛ بل تسلسل: أولاً هذا، ثم ذاك.",
+    "الثبات دون خشونة يُتعلّم في اختيار الكلمات، لا في رفع الصوت.",
+    "أقبل الحجة وأُبقي الموقف، والأمران يتسعان لجملة واحدة."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day17",
+   "sourceSentenceId": "pt-c2-day17-s10",
+   "explanationAr": "«Firmeza sem aspereza se aprende na escolha das palavras, não no volume.» معناها «الثبات دون خشونة يُتعلّم في اختيار الكلمات، لا في رفع الصوت.»."
+  },
+  {
+   "id": "pt-c2-day17-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Isso não é uma recusa; é uma sequência: primeiro isso, depois aquilo.",
+   "sentencePt": "Isso não é uma recusa; é uma sequência: primeiro isso, depois aquilo.",
+   "choices": [
+    "إن قلت نعم الآن، فإني أكذب عليك بعد أسبوعين.",
+    "أقبل الحجة وأُبقي الموقف، والأمران يتسعان لجملة واحدة.",
+    "هذا ليس رفضاً؛ بل تسلسل: أولاً هذا، ثم ذاك.",
+    "الثبات دون خشونة يُتعلّم في اختيار الكلمات، لا في رفع الصوت."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day17",
+   "sourceSentenceId": "pt-c2-day17-s05",
+   "explanationAr": "«Isso não é uma recusa; é uma sequência: primeiro isso, depois aquilo.» معناها «هذا ليس رفضاً؛ بل تسلسل: أولاً هذا، ثم ذاك.»."
+  },
+  {
+   "id": "pt-c2-day17-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Você tem razão no ____, e eu não vou mudar a decisão.",
+   "sentencePt": "Você tem razão no ____, e eu não vou mudar a decisão.",
+   "choices": [
+    "diagnóstico",
+    "urgência",
+    "sequência",
+    "recusa"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day17",
+   "sourceSentenceId": "pt-c2-day17-s01",
+   "explanationAr": "«Você tem razão no diagnóstico, e eu não vou mudar a decisão.» — الكلمة الصحيحة هي «diagnóstico»."
+  },
+  {
+   "id": "pt-c2-day17-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Não é teimosia; é que o ____ de mudar agora é maior.",
+   "sentencePt": "Não é teimosia; é que o ____ de mudar agora é maior.",
+   "choices": [
+    "fazer",
+    "minto",
+    "custo",
+    "disser"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day17",
+   "sourceSentenceId": "pt-c2-day17-s03",
+   "explanationAr": "«Não é teimosia; é que o custo de mudar agora é maior.» — الكلمة الصحيحة هي «custo»."
+  },
+  {
+   "id": "pt-c2-day18-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Com uma condição: se o corte voltar no trimestre que vem, a gente não refaz essa conversa do zero.",
+   "sentencePt": "Com uma condição: se o corte voltar no trimestre que vem, a gente não refaz essa conversa do zero.",
+   "choices": [
+    "مهلة الردّ. اليوم أنتظر ثلاثة أيام على معلومة منك، والعميل ينتظرني.",
+    "ولا أنا. إن قطعت عشرين في المئة من قسمي، أخسر عميلين هذا الربع.",
+    "بشرط: إن عاد القطع في الربع القادم، لا نعيد هذه المحادثة من الصفر.",
+    "القطع عشرون في المئة، وليس عندي عشرون في المئة أقطعها دون أن تتوقف العملية."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day18",
+   "sourceSentenceId": "pt-c2-day18-s24",
+   "explanationAr": "«Com uma condição: se o corte voltar no trimestre que vem, a gente não refaz essa conversa do zero.» معناها «بشرط: إن عاد القطع في الربع القادم، لا نعيد هذه المحادثة من الصفر.»."
+  },
+  {
+   "id": "pt-c2-day18-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Prazo de resposta. Hoje eu espero três dias por uma informação sua, e o cliente espera por mim.",
+   "sentencePt": "Prazo de resposta. Hoje eu espero três dias por uma informação sua, e o cliente espera por mim.",
+   "choices": [
+    "القطع عشرون في المئة، وليس عندي عشرون في المئة أقطعها دون أن تتوقف العملية.",
+    "ولا أنا. إن قطعت عشرين في المئة من قسمي، أخسر عميلين هذا الربع.",
+    "بشرط: إن عاد القطع في الربع القادم، لا نعيد هذه المحادثة من الصفر.",
+    "مهلة الردّ. اليوم أنتظر ثلاثة أيام على معلومة منك، والعميل ينتظرني."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day18",
+   "sourceSentenceId": "pt-c2-day18-s18",
+   "explanationAr": "«Prazo de resposta. Hoje eu espero três dias por uma informação sua, e o cliente espera por mim.» معناها «مهلة الردّ. اليوم أنتظر ثلاثة أيام على معلومة منك، والعميل ينتظرني.»."
+  },
+  {
+   "id": "pt-c2-day18-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O corte é de vinte por cento, e eu não tenho vinte por cento para cortar sem parar a operação.",
+   "sentencePt": "O corte é de vinte por cento, e eu não tenho vinte por cento para cortar sem parar a operação.",
+   "choices": [
+    "بشرط: إن عاد القطع في الربع القادم، لا نعيد هذه المحادثة من الصفر.",
+    "ولا أنا. إن قطعت عشرين في المئة من قسمي، أخسر عميلين هذا الربع.",
+    "مهلة الردّ. اليوم أنتظر ثلاثة أيام على معلومة منك، والعميل ينتظرني.",
+    "القطع عشرون في المئة، وليس عندي عشرون في المئة أقطعها دون أن تتوقف العملية."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day18",
+   "sourceSentenceId": "pt-c2-day18-s01",
+   "explanationAr": "«O corte é de vinte por cento, e eu não tenho vinte por cento para cortar sem parar a operação.» معناها «القطع عشرون في المئة، وليس عندي عشرون في المئة أقطعها دون أن تتوقف العملية.»."
+  },
+  {
+   "id": "pt-c2-day18-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Eu também não. Se eu cortar vinte por cento da minha área, perco dois clientes este ____.",
+   "sentencePt": "Eu também não. Se eu cortar vinte por cento da minha área, perco dois clientes este ____.",
+   "choices": [
+    "proposta",
+    "trimestre",
+    "preciso",
+    "decidiu"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day18",
+   "sourceSentenceId": "pt-c2-day18-s02",
+   "explanationAr": "«Eu também não. Se eu cortar vinte por cento da minha área, perco dois clientes este trimestre.» — الكلمة الصحيحة هي «trimestre»."
+  },
+  {
+   "id": "pt-c2-day18-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Então o corte não cabe em uma área só, e ____ tem que dizer isso para cima.",
+   "sentencePt": "Então o corte não cabe em uma área só, e ____ tem que dizer isso para cima.",
+   "choices": [
+    "alguém",
+    "serve",
+    "voltar",
+    "condição"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day18",
+   "sourceSentenceId": "pt-c2-day18-s03",
+   "explanationAr": "«Então o corte não cabe em uma área só, e alguém tem que dizer isso para cima.» — الكلمة الصحيحة هي «alguém»."
+  },
+  {
+   "id": "pt-c2-day19-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Um texto para quem discorda não é um texto mais brando; é um texto mais difícil de recusar.",
+   "sentencePt": "Um texto para quem discorda não é um texto mais brando; é um texto mais difícil de recusar.",
+   "choices": [
+    "النص المكتوب لمن يخالفك ليس نصاً ألين؛ بل نصاً يصعب رفضه.",
+    "إن خالفت في البيانات، يسقط بقية الوثيقة؛ لذلك تأتي البيانات أولاً.",
+    "أكتب منطلِقاً من وجهة نظرك لا من وجهتي، كي لا تتوقف عند السطر الأول.",
+    "كتبت ثلاث نسخ، وحذفت من كلها الكلمة التي يمكن أن تُقرأ اتهاماً."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day19",
+   "sourceSentenceId": "pt-c2-day19-s08",
+   "explanationAr": "«Um texto para quem discorda não é um texto mais brando; é um texto mais difícil de recusar.» معناها «النص المكتوب لمن يخالفك ليس نصاً ألين؛ بل نصاً يصعب رفضه.»."
+  },
+  {
+   "id": "pt-c2-day19-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Deixei a pergunta no fim, para que ele chegue nela já tendo lido o que não pode negar.",
+   "sentencePt": "Deixei a pergunta no fim, para que ele chegue nela já tendo lido o que não pode negar.",
+   "choices": [
+    "كتبت ثلاث نسخ، وحذفت من كلها الكلمة التي يمكن أن تُقرأ اتهاماً.",
+    "أكتب منطلِقاً من وجهة نظرك لا من وجهتي، كي لا تتوقف عند السطر الأول.",
+    "تركت السؤال في النهاية، ليصل إليه وقد قرأ ما لا يستطيع إنكاره.",
+    "إن خالفت في البيانات، يسقط بقية الوثيقة؛ لذلك تأتي البيانات أولاً."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day19",
+   "sourceSentenceId": "pt-c2-day19-s09",
+   "explanationAr": "«Deixei a pergunta no fim, para que ele chegue nela já tendo lido o que não pode negar.» معناها «تركت السؤال في النهاية، ليصل إليه وقد قرأ ما لا يستطيع إنكاره.»."
+  },
+  {
+   "id": "pt-c2-day19-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se você discordar do dado, o resto do documento cai; por isso o dado vem primeiro.",
+   "sentencePt": "Se você discordar do dado, o resto do documento cai; por isso o dado vem primeiro.",
+   "choices": [
+    "إن خالفت في البيانات، يسقط بقية الوثيقة؛ لذلك تأتي البيانات أولاً.",
+    "تركت السؤال في النهاية، ليصل إليه وقد قرأ ما لا يستطيع إنكاره.",
+    "كتبت ثلاث نسخ، وحذفت من كلها الكلمة التي يمكن أن تُقرأ اتهاماً.",
+    "أكتب منطلِقاً من وجهة نظرك لا من وجهتي، كي لا تتوقف عند السطر الأول."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day19",
+   "sourceSentenceId": "pt-c2-day19-s06",
+   "explanationAr": "«Se você discordar do dado, o resto do documento cai; por isso o dado vem primeiro.» معناها «إن خالفت في البيانات، يسقط بقية الوثيقة؛ لذلك تأتي البيانات أولاً.»."
+  },
+  {
+   "id": "pt-c2-day19-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Escrevo ____ do seu ponto, não do meu, para você não parar na primeira linha.",
+   "sentencePt": "Escrevo ____ do seu ponto, não do meu, para você não parar na primeira linha.",
+   "choices": [
+    "primeiro",
+    "partindo",
+    "prazo",
+    "parar"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day19",
+   "sourceSentenceId": "pt-c2-day19-s01",
+   "explanationAr": "«Escrevo partindo do seu ponto, não do meu, para você não parar na primeira linha.» — الكلمة الصحيحة هي «partindo»."
+  },
+  {
+   "id": "pt-c2-day19-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Você tem razão em uma coisa, e ela vem ____: o prazo foi curto.",
+   "sentencePt": "Você tem razão em uma coisa, e ela vem ____: o prazo foi curto.",
+   "choices": [
+    "parágrafo",
+    "palavra",
+    "primeiro",
+    "ninguém"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day19",
+   "sourceSentenceId": "pt-c2-day19-s02",
+   "explanationAr": "«Você tem razão em uma coisa, e ela vem primeiro: o prazo foi curto.» — الكلمة الصحيحة هي «primeiro»."
+  },
+  {
+   "id": "pt-c2-day20-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Deixei a data em aberto de propósito, para não prometer o que não controlo.",
+   "sentencePt": "Deixei a data em aberto de propósito, para não prometer o que não controlo.",
+   "choices": [
+    "الوضوح ليس فظاظة؛ الفظاظة أن تدع الآخر يكتشف لاحقاً.",
+    "الترك مفتوحاً لا ينجح إلا حين تكون القراءتان مقبولتين.",
+    "أفضّل جملة قاسية وواضحة على جملة جميلة يقرأها كل واحد كما يريد.",
+    "تركت التاريخ مفتوحاً عن قصد، كي لا أعِد بما لا أتحكّم فيه."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day20",
+   "sourceSentenceId": "pt-c2-day20-s01",
+   "explanationAr": "«Deixei a data em aberto de propósito, para não prometer o que não controlo.» معناها «تركت التاريخ مفتوحاً عن قصد، كي لا أعِد بما لا أتحكّم فيه.»."
+  },
+  {
+   "id": "pt-c2-day20-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Prefiro uma frase dura e clara a uma frase bonita que cada um lê como quer.",
+   "sentencePt": "Prefiro uma frase dura e clara a uma frase bonita que cada um lê como quer.",
+   "choices": [
+    "الوضوح ليس فظاظة؛ الفظاظة أن تدع الآخر يكتشف لاحقاً.",
+    "تركت التاريخ مفتوحاً عن قصد، كي لا أعِد بما لا أتحكّم فيه.",
+    "الترك مفتوحاً لا ينجح إلا حين تكون القراءتان مقبولتين.",
+    "أفضّل جملة قاسية وواضحة على جملة جميلة يقرأها كل واحد كما يريد."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day20",
+   "sourceSentenceId": "pt-c2-day20-s06",
+   "explanationAr": "«Prefiro uma frase dura e clara a uma frase bonita que cada um lê como quer.» معناها «أفضّل جملة قاسية وواضحة على جملة جميلة يقرأها كل واحد كما يريد.»."
+  },
+  {
+   "id": "pt-c2-day20-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Clareza não é grosseria; grosseria é deixar o outro descobrir depois.",
+   "sentencePt": "Clareza não é grosseria; grosseria é deixar o outro descobrir depois.",
+   "choices": [
+    "الوضوح ليس فظاظة؛ الفظاظة أن تدع الآخر يكتشف لاحقاً.",
+    "تركت التاريخ مفتوحاً عن قصد، كي لا أعِد بما لا أتحكّم فيه.",
+    "الترك مفتوحاً لا ينجح إلا حين تكون القراءتان مقبولتين.",
+    "أفضّل جملة قاسية وواضحة على جملة جميلة يقرأها كل واحد كما يريد."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day20",
+   "sourceSentenceId": "pt-c2-day20-s10",
+   "explanationAr": "«Clareza não é grosseria; grosseria é deixar o outro descobrir depois.» معناها «الوضوح ليس فظاظة؛ الفظاظة أن تدع الآخر يكتشف لاحقاً.»."
+  },
+  {
+   "id": "pt-c2-day20-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Isso não foi ____; foi falta de coragem de dizer não.",
+   "sentencePt": "Isso não foi ____; foi falta de coragem de dizer não.",
+   "choices": [
+    "ambiguidade",
+    "telefone",
+    "podemos",
+    "Clareza"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day20",
+   "sourceSentenceId": "pt-c2-day20-s02",
+   "explanationAr": "«Isso não foi ambiguidade; foi falta de coragem de dizer não.» — الكلمة الصحيحة هي «ambiguidade»."
+  },
+  {
+   "id": "pt-c2-day20-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "A frase aceita duas leituras, e a outra leitura custa ____.",
+   "sentencePt": "A frase aceita duas leituras, e a outra leitura custa ____.",
+   "choices": [
+    "contrato",
+    "telefone",
+    "dinheiro",
+    "aceitáveis"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day20",
+   "sourceSentenceId": "pt-c2-day20-s03",
+   "explanationAr": "«A frase aceita duas leituras, e a outra leitura custa dinheiro.» — الكلمة الصحيحة هي «dinheiro»."
+  },
+  {
+   "id": "pt-c2-day21-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Não estou pedindo desconto; estou pedindo o custo real, sem margem escondida.",
+   "sentencePt": "Não estou pedindo desconto; estou pedindo o custo real, sem margem escondida.",
+   "choices": [
+    "أنا لا أطلب خصماً؛ أطلب الكلفة الحقيقية دون هامش مخفي.",
+    "أفضّل سماع الرقم القبيح اليوم على اكتشافه عند الإقفال.",
+    "من يتحدث عن المال باللفّ والدوران يدفع فائدة على اللفّ.",
+    "إن قبلت هذا السعر، أمرّره إلى العميل، وهو لن يقبله."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day21",
+   "sourceSentenceId": "pt-c2-day21-s04",
+   "explanationAr": "«Não estou pedindo desconto; estou pedindo o custo real, sem margem escondida.» معناها «أنا لا أطلب خصماً؛ أطلب الكلفة الحقيقية دون هامش مخفي.»."
+  },
+  {
+   "id": "pt-c2-day21-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se eu aceitar esse preço, eu repasso para o cliente, e ele não aceita.",
+   "sentencePt": "Se eu aceitar esse preço, eu repasso para o cliente, e ele não aceita.",
+   "choices": [
+    "إن قبلت هذا السعر، أمرّره إلى العميل، وهو لن يقبله.",
+    "من يتحدث عن المال باللفّ والدوران يدفع فائدة على اللفّ.",
+    "أنا لا أطلب خصماً؛ أطلب الكلفة الحقيقية دون هامش مخفي.",
+    "أفضّل سماع الرقم القبيح اليوم على اكتشافه عند الإقفال."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day21",
+   "sourceSentenceId": "pt-c2-day21-s05",
+   "explanationAr": "«Se eu aceitar esse preço, eu repasso para o cliente, e ele não aceita.» معناها «إن قبلت هذا السعر، أمرّره إلى العميل، وهو لن يقبله.»."
+  },
+  {
+   "id": "pt-c2-day21-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Eu prefiro ouvir o número feio hoje do que descobri-lo no fechamento.",
+   "sentencePt": "Eu prefiro ouvir o número feio hoje do que descobri-lo no fechamento.",
+   "choices": [
+    "من يتحدث عن المال باللفّ والدوران يدفع فائدة على اللفّ.",
+    "أنا لا أطلب خصماً؛ أطلب الكلفة الحقيقية دون هامش مخفي.",
+    "أفضّل سماع الرقم القبيح اليوم على اكتشافه عند الإقفال.",
+    "إن قبلت هذا السعر، أمرّره إلى العميل، وهو لن يقبله."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day21",
+   "sourceSentenceId": "pt-c2-day21-s09",
+   "explanationAr": "«Eu prefiro ouvir o número feio hoje do que descobri-lo no fechamento.» معناها «أفضّل سماع الرقم القبيح اليوم على اكتشافه عند الإقفال.»."
+  },
+  {
+   "id": "pt-c2-day21-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Não é questão de valor; é questão de quem paga a ____.",
+   "sentencePt": "Não é questão de valor; é questão de quem paga a ____.",
+   "choices": [
+    "prefiro",
+    "clareza",
+    "diferença",
+    "errado"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day21",
+   "sourceSentenceId": "pt-c2-day21-s01",
+   "explanationAr": "«Não é questão de valor; é questão de quem paga a diferença.» — الكلمة الصحيحة هي «diferença»."
+  },
+  {
+   "id": "pt-c2-day21-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "O preço está certo; o que está errado é o que ele ____.",
+   "sentencePt": "O preço está certo; o que está errado é o que ele ____.",
+   "choices": [
+    "rodeio",
+    "certo",
+    "inclui",
+    "reuniões"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day21",
+   "sourceSentenceId": "pt-c2-day21-s02",
+   "explanationAr": "«O preço está certo; o que está errado é o que ele inclui.» — الكلمة الصحيحة هي «inclui»."
+  },
+  {
+   "id": "pt-c2-day22-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Não consigo agora, e não vou fingir que consigo para você sair daqui tranquilo.",
+   "sentencePt": "Não consigo agora, e não vou fingir que consigo para você sair daqui tranquilo.",
+   "choices": [
+    "لا أستطيع الآن، ولن أتظاهر بأنني أستطيع كي تخرج من هنا مطمئناً.",
+    "«لا» واضحة اليوم تكلّف محادثة؛ و«نعم» كاذبة تكلّف العلاقة.",
+    "يبقى الباب مفتوحاً من جهة ما أستطيع، لا من جهة ما لا أستطيع.",
+    "إن قلت نعم لكل شيء، يأتي الـ«لا» لاحقاً، ويأتي أسوأ."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day22",
+   "sourceSentenceId": "pt-c2-day22-s07",
+   "explanationAr": "«Não consigo agora, e não vou fingir que consigo para você sair daqui tranquilo.» معناها «لا أستطيع الآن، ولن أتظاهر بأنني أستطيع كي تخرج من هنا مطمئناً.»."
+  },
+  {
+   "id": "pt-c2-day22-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A porta fica aberta do lado do que eu posso, não do lado do que eu não posso.",
+   "sentencePt": "A porta fica aberta do lado do que eu posso, não do lado do que eu não posso.",
+   "choices": [
+    "«لا» واضحة اليوم تكلّف محادثة؛ و«نعم» كاذبة تكلّف العلاقة.",
+    "يبقى الباب مفتوحاً من جهة ما أستطيع، لا من جهة ما لا أستطيع.",
+    "إن قلت نعم لكل شيء، يأتي الـ«لا» لاحقاً، ويأتي أسوأ.",
+    "لا أستطيع الآن، ولن أتظاهر بأنني أستطيع كي تخرج من هنا مطمئناً."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day22",
+   "sourceSentenceId": "pt-c2-day22-s09",
+   "explanationAr": "«A porta fica aberta do lado do que eu posso, não do lado do que eu não posso.» معناها «يبقى الباب مفتوحاً من جهة ما أستطيع، لا من جهة ما لا أستطيع.»."
+  },
+  {
+   "id": "pt-c2-day22-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Um não claro hoje custa uma conversa; um sim falso custa a relação.",
+   "sentencePt": "Um não claro hoje custa uma conversa; um sim falso custa a relação.",
+   "choices": [
+    "«لا» واضحة اليوم تكلّف محادثة؛ و«نعم» كاذبة تكلّف العلاقة.",
+    "لا أستطيع الآن، ولن أتظاهر بأنني أستطيع كي تخرج من هنا مطمئناً.",
+    "يبقى الباب مفتوحاً من جهة ما أستطيع، لا من جهة ما لا أستطيع.",
+    "إن قلت نعم لكل شيء، يأتي الـ«لا» لاحقاً، ويأتي أسوأ."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day22",
+   "sourceSentenceId": "pt-c2-day22-s10",
+   "explanationAr": "«Um não claro hoje custa uma conversa; um sim falso custa a relação.» معناها ««لا» واضحة اليوم تكلّف محادثة؛ و«نعم» كاذبة تكلّف العلاقة.»."
+  },
+  {
+   "id": "pt-c2-day22-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Não vou fazer isso, e vou ____ em uma frase por quê.",
+   "sentencePt": "Não vou fazer isso, e vou ____ em uma frase por quê.",
+   "choices": [
+    "Recuso",
+    "explicar",
+    "posso",
+    "projeto"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day22",
+   "sourceSentenceId": "pt-c2-day22-s01",
+   "explanationAr": "«Não vou fazer isso, e vou explicar em uma frase por quê.» — الكلمة الصحيحة هي «explicar»."
+  },
+  {
+   "id": "pt-c2-day22-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Hoje não; em ____, com outra equipe, talvez.",
+   "sentencePt": "Hoje não; em ____, com outra equipe, talvez.",
+   "choices": [
+    "janeiro",
+    "agora",
+    "porta",
+    "conversa"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day22",
+   "sourceSentenceId": "pt-c2-day22-s02",
+   "explanationAr": "«Hoje não; em janeiro, com outra equipe, talvez.» — الكلمة الصحيحة هي «janeiro»."
+  },
+  {
+   "id": "pt-c2-day23-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Assumo a parte que é minha; a outra parte não é minha e eu não vou carregar.",
+   "sentencePt": "Assumo a parte que é minha; a outra parte não é minha e eu não vou carregar.",
+   "choices": [
+    "أتحمّل الجزء الذي هو لي؛ والجزء الآخر ليس لي ولن أحمله.",
+    "الاعتذار دون قول ما سيتغيّر هو طلب لتكرار الأمر.",
+    "كان يمكنني أن أقول قبل ذلك، ولم أقل. هذا خطئي.",
+    "ما يتغيّر من اليوم هو هذا، ويمكنك أن تحاسبني عليه."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day23",
+   "sourceSentenceId": "pt-c2-day23-s02",
+   "explanationAr": "«Assumo a parte que é minha; a outra parte não é minha e eu não vou carregar.» معناها «أتحمّل الجزء الذي هو لي؛ والجزء الآخر ليس لي ولن أحمله.»."
+  },
+  {
+   "id": "pt-c2-day23-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Não vou pedir desculpa pelo que eu não fiz só para encerrar o assunto.",
+   "sentencePt": "Não vou pedir desculpa pelo que eu não fiz só para encerrar o assunto.",
+   "choices": [
+    "ما يتغيّر من اليوم هو هذا، ويمكنك أن تحاسبني عليه.",
+    "الاعتذار دون قول ما سيتغيّر هو طلب لتكرار الأمر.",
+    "أتحمّل الجزء الذي هو لي؛ والجزء الآخر ليس لي ولن أحمله.",
+    "لن أعتذر عمّا لم أفعله لمجرد إنهاء الموضوع."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day23",
+   "sourceSentenceId": "pt-c2-day23-s08",
+   "explanationAr": "«Não vou pedir desculpa pelo que eu não fiz só para encerrar o assunto.» معناها «لن أعتذر عمّا لم أفعله لمجرد إنهاء الموضوع.»."
+  },
+  {
+   "id": "pt-c2-day23-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Não foi falta de respeito; foi falta de tempo, e isso não é desculpa.",
+   "sentencePt": "Não foi falta de respeito; foi falta de tempo, e isso não é desculpa.",
+   "choices": [
+    "ما يتغيّر من اليوم هو هذا، ويمكنك أن تحاسبني عليه.",
+    "الاعتذار دون قول ما سيتغيّر هو طلب لتكرار الأمر.",
+    "أتحمّل الجزء الذي هو لي؛ والجزء الآخر ليس لي ولن أحمله.",
+    "لم يكن نقص احترام؛ بل نقص وقت، وهذا ليس عذراً."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day23",
+   "sourceSentenceId": "pt-c2-day23-s05",
+   "explanationAr": "«Não foi falta de respeito; foi falta de tempo, e isso não é desculpa.» معناها «لم يكن نقص احترام؛ بل نقص وقت، وهذا ليس عذراً.»."
+  },
+  {
+   "id": "pt-c2-day23-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Errei em não te avisar, e não vou ____ por que demorei.",
+   "sentencePt": "Errei em não te avisar, e não vou ____ por que demorei.",
+   "choices": [
+    "demorei",
+    "assunto",
+    "específica",
+    "explicar"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day23",
+   "sourceSentenceId": "pt-c2-day23-s01",
+   "explanationAr": "«Errei em não te avisar, e não vou explicar por que demorei.» — الكلمة الصحيحة هي «explicar»."
+  },
+  {
+   "id": "pt-c2-day23-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "____ pela frase, não pela decisão.",
+   "sentencePt": "____ pela frase, não pela decisão.",
+   "choices": [
+    "Desculpa",
+    "aconteceu",
+    "outra",
+    "antes"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day23",
+   "sourceSentenceId": "pt-c2-day23-s03",
+   "explanationAr": "«Desculpa pela frase, não pela decisão.» — الكلمة الصحيحة هي «Desculpa»."
+  },
+  {
+   "id": "pt-c2-day24-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Então a integração fica e saem os dois relatórios, mais uma entrega semanal em vez de diária.",
+   "sentencePt": "Então a integração fica e saem os dois relatórios, mais uma entrega semanal em vez de diária.",
+   "choices": [
+    "يمكنك أن تريد الاثنين، وأنا لا أستطيع تسليم الاثنين. إحدى الجملتين صحيحة.",
+    "إن كان الموعد هو ما لا يمكن تغييره، فالنطاق هو ما يجب أن يتغيّر. اختر واحداً.",
+    "إذن يبقى التكامل ويخرج التقريران، مع تسليم أسبوعي بدل اليومي.",
+    "إذن اتفقنا: نطاق مخفّض مكتوب، وموعد محفوظ، واتصال اليوم، وكلانا على الخط."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day24",
+   "sourceSentenceId": "pt-c2-day24-s11",
+   "explanationAr": "«Então a integração fica e saem os dois relatórios, mais uma entrega semanal em vez de diária.» معناها «إذن يبقى التكامل ويخرج التقريران، مع تسليم أسبوعي بدل اليومي.»."
+  },
+  {
+   "id": "pt-c2-day24-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Então está combinado: escopo reduzido escrito, data mantida, ligação hoje, os dois na linha.",
+   "sentencePt": "Então está combinado: escopo reduzido escrito, data mantida, ligação hoje, os dois na linha.",
+   "choices": [
+    "يمكنك أن تريد الاثنين، وأنا لا أستطيع تسليم الاثنين. إحدى الجملتين صحيحة.",
+    "ولا أنا. الأخبار السيئة من اثنين تبدو قراراً؛ ومن واحد تبدو عذراً.",
+    "إن كان الموعد هو ما لا يمكن تغييره، فالنطاق هو ما يجب أن يتغيّر. اختر واحداً.",
+    "إذن اتفقنا: نطاق مخفّض مكتوب، وموعد محفوظ، واتصال اليوم، وكلانا على الخط."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day24",
+   "sourceSentenceId": "pt-c2-day24-s29",
+   "explanationAr": "«Então está combinado: escopo reduzido escrito, data mantida, ligação hoje, os dois na linha.» معناها «إذن اتفقنا: نطاق مخفّض مكتوب، وموعد محفوظ، واتصال اليوم، وكلانا على الخط.»."
+  },
+  {
+   "id": "pt-c2-day24-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Você pode querer os dois e eu não posso entregar os dois. Uma dessas frases é verdadeira.",
+   "sentencePt": "Você pode querer os dois e eu não posso entregar os dois. Uma dessas frases é verdadeira.",
+   "choices": [
+    "إذن اتفقنا: نطاق مخفّض مكتوب، وموعد محفوظ، واتصال اليوم، وكلانا على الخط.",
+    "إن كان الموعد هو ما لا يمكن تغييره، فالنطاق هو ما يجب أن يتغيّر. اختر واحداً.",
+    "ولا أنا. الأخبار السيئة من اثنين تبدو قراراً؛ ومن واحد تبدو عذراً.",
+    "يمكنك أن تريد الاثنين، وأنا لا أستطيع تسليم الاثنين. إحدى الجملتين صحيحة."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day24",
+   "sourceSentenceId": "pt-c2-day24-s07",
+   "explanationAr": "«Você pode querer os dois e eu não posso entregar os dois. Uma dessas frases é verdadeira.» معناها «يمكنك أن تريد الاثنين، وأنا لا أستطيع تسليم الاثنين. إحدى الجملتين صحيحة.»."
+  },
+  {
+   "id": "pt-c2-day24-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Antes de dizer se dá, eu quero ____ o que está por trás do pedido.",
+   "sentencePt": "Antes de dizer se dá, eu quero ____ o que está por trás do pedido.",
+   "choices": [
+    "pessoa",
+    "entender",
+    "ninguém",
+    "Escrito"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day24",
+   "sourceSentenceId": "pt-c2-day24-s01",
+   "explanationAr": "«Antes de dizer se dá, eu quero entender o que está por trás do pedido.» — الكلمة الصحيحة هي «entender»."
+  },
+  {
+   "id": "pt-c2-day24-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Está por trás uma data que eu já ____ para outra pessoa.",
+   "sentencePt": "Está por trás uma data que eu já ____ para outra pessoa.",
+   "choices": [
+    "ligação",
+    "consigo",
+    "integração",
+    "prometi"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day24",
+   "sourceSentenceId": "pt-c2-day24-s02",
+   "explanationAr": "«Está por trás uma data que eu já prometi para outra pessoa.» — الكلمة الصحيحة هي «prometi»."
+  },
+  {
+   "id": "pt-c2-day25-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Pense nisso como uma fechadura: dá para abrir sem chave, mas depois ela não fecha mais.",
+   "sentencePt": "Pense nisso como uma fechadura: dá para abrir sem chave, mas depois ela não fecha mais.",
+   "choices": [
+    "إن فعلت ذلك بالطريقة التي طلبتها، يعمل النظام ولا يعمل التدقيق.",
+    "الخطر ليس اليوم؛ بل في اليوم الذي يحتاج فيه أحد إلى التحقق.",
+    "القرار الفني المشروح في جملة واحدة يكفّ عن أن يكون فنياً.",
+    "تخيّل الأمر قفلاً: يمكن فتحه دون مفتاح، لكنه لا يُغلق بعدها."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day25",
+   "sourceSentenceId": "pt-c2-day25-s03",
+   "explanationAr": "«Pense nisso como uma fechadura: dá para abrir sem chave, mas depois ela não fecha mais.» معناها «تخيّل الأمر قفلاً: يمكن فتحه دون مفتاح، لكنه لا يُغلق بعدها.»."
+  },
+  {
+   "id": "pt-c2-day25-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se eu fizer isso do jeito que você pediu, o sistema funciona e a auditoria não.",
+   "sentencePt": "Se eu fizer isso do jeito que você pediu, o sistema funciona e a auditoria não.",
+   "choices": [
+    "إن فعلت ذلك بالطريقة التي طلبتها، يعمل النظام ولا يعمل التدقيق.",
+    "القرار الفني المشروح في جملة واحدة يكفّ عن أن يكون فنياً.",
+    "تخيّل الأمر قفلاً: يمكن فتحه دون مفتاح، لكنه لا يُغلق بعدها.",
+    "الخطر ليس اليوم؛ بل في اليوم الذي يحتاج فيه أحد إلى التحقق."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day25",
+   "sourceSentenceId": "pt-c2-day25-s02",
+   "explanationAr": "«Se eu fizer isso do jeito que você pediu, o sistema funciona e a auditoria não.» معناها «إن فعلت ذلك بالطريقة التي طلبتها، يعمل النظام ولا يعمل التدقيق.»."
+  },
+  {
+   "id": "pt-c2-day25-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se a decisão for essa, eu escrevo o que ela custa, para ficar registrado.",
+   "sentencePt": "Se a decisão for essa, eu escrevo o que ela custa, para ficar registrado.",
+   "choices": [
+    "تخيّل الأمر قفلاً: يمكن فتحه دون مفتاح، لكنه لا يُغلق بعدها.",
+    "إن فعلت ذلك بالطريقة التي طلبتها، يعمل النظام ولا يعمل التدقيق.",
+    "الخطر ليس اليوم؛ بل في اليوم الذي يحتاج فيه أحد إلى التحقق.",
+    "إن كان القرار كذلك، أكتب كلفته كي تُسجَّل."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day25",
+   "sourceSentenceId": "pt-c2-day25-s06",
+   "explanationAr": "«Se a decisão for essa, eu escrevo o que ela custa, para ficar registrado.» معناها «إن كان القرار كذلك، أكتب كلفته كي تُسجَّل.»."
+  },
+  {
+   "id": "pt-c2-day25-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Não vou usar o termo ____; vou usar o efeito dele.",
+   "sentencePt": "Não vou usar o termo ____; vou usar o efeito dele.",
+   "choices": [
+    "apresenta",
+    "decisão",
+    "conferir",
+    "técnico"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day25",
+   "sourceSentenceId": "pt-c2-day25-s01",
+   "explanationAr": "«Não vou usar o termo técnico; vou usar o efeito dele.» — الكلمة الصحيحة هي «técnico»."
+  },
+  {
+   "id": "pt-c2-day25-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "O ____ não é hoje; é no dia em que alguém precisar conferir.",
+   "sentencePt": "O ____ não é hoje; é no dia em que alguém precisar conferir.",
+   "choices": [
+    "precisar",
+    "risco",
+    "jeito",
+    "saber"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day25",
+   "sourceSentenceId": "pt-c2-day25-s04",
+   "explanationAr": "«O risco não é hoje; é no dia em que alguém precisar conferir.» — الكلمة الصحيحة هي «risco»."
+  },
+  {
+   "id": "pt-c2-day26-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Um não posso dito com clareza poupa mais desconfiança do que uma resposta vaga.",
+   "sentencePt": "Um não posso dito com clareza poupa mais desconfiança do que uma resposta vaga.",
+   "choices": [
+    "هذا مشمول بالسرية؛ أستطيع الحديث عن الإجراء، لا عن الحالة.",
+    "حين لا أستطيع الإجابة، أقول إنني لا أستطيع، ولا أغيّر الموضوع.",
+    "«لا أستطيع» تُقال بوضوح توفّر من الشك أكثر مما توفّره إجابة غامضة.",
+    "لا أستطيع الخوض في هذه التفصيلة، وليس الأمر نقصاً في الرغبة."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day26",
+   "sourceSentenceId": "pt-c2-day26-s09",
+   "explanationAr": "«Um não posso dito com clareza poupa mais desconfiança do que uma resposta vaga.» معناها ««لا أستطيع» تُقال بوضوح توفّر من الشك أكثر مما توفّره إجابة غامضة.»."
+  },
+  {
+   "id": "pt-c2-day26-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Quando eu não puder responder, eu digo que não posso, e não mudo de assunto.",
+   "sentencePt": "Quando eu não puder responder, eu digo que não posso, e não mudo de assunto.",
+   "choices": [
+    "لا أستطيع الخوض في هذه التفصيلة، وليس الأمر نقصاً في الرغبة.",
+    "«لا أستطيع» تُقال بوضوح توفّر من الشك أكثر مما توفّره إجابة غامضة.",
+    "هذا مشمول بالسرية؛ أستطيع الحديث عن الإجراء، لا عن الحالة.",
+    "حين لا أستطيع الإجابة، أقول إنني لا أستطيع، ولا أغيّر الموضوع."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day26",
+   "sourceSentenceId": "pt-c2-day26-s08",
+   "explanationAr": "«Quando eu não puder responder, eu digo que não posso, e não mudo de assunto.» معناها «حين لا أستطيع الإجابة، أقول إنني لا أستطيع، ولا أغيّر الموضوع.»."
+  },
+  {
+   "id": "pt-c2-day26-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Isso está sob confidencialidade; posso falar do processo, não do caso.",
+   "sentencePt": "Isso está sob confidencialidade; posso falar do processo, não do caso.",
+   "choices": [
+    "حين لا أستطيع الإجابة، أقول إنني لا أستطيع، ولا أغيّر الموضوع.",
+    "«لا أستطيع» تُقال بوضوح توفّر من الشك أكثر مما توفّره إجابة غامضة.",
+    "لا أستطيع الخوض في هذه التفصيلة، وليس الأمر نقصاً في الرغبة.",
+    "هذا مشمول بالسرية؛ أستطيع الحديث عن الإجراء، لا عن الحالة."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day26",
+   "sourceSentenceId": "pt-c2-day26-s03",
+   "explanationAr": "«Isso está sob confidencialidade; posso falar do processo, não do caso.» معناها «هذا مشمول بالسرية؛ أستطيع الحديث عن الإجراء، لا عن الحالة.»."
+  },
+  {
+   "id": "pt-c2-day26-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Não posso entrar nesse ____, e não é por falta de vontade.",
+   "sentencePt": "Não posso entrar nesse ____, e não é por falta de vontade.",
+   "choices": [
+    "poupa",
+    "detalhe",
+    "posso",
+    "tomada"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day26",
+   "sourceSentenceId": "pt-c2-day26-s01",
+   "explanationAr": "«Não posso entrar nesse detalhe, e não é por falta de vontade.» — الكلمة الصحيحة هي «detalhe»."
+  },
+  {
+   "id": "pt-c2-day26-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "O que eu posso dizer é que a ____ não foi tomada aqui.",
+   "sentencePt": "O que eu posso dizer é que a ____ não foi tomada aqui.",
+   "choices": [
+    "caminho",
+    "puder",
+    "confidencialidade",
+    "decisão"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day26",
+   "sourceSentenceId": "pt-c2-day26-s02",
+   "explanationAr": "«O que eu posso dizer é que a decisão não foi tomada aqui.» — الكلمة الصحيحة هي «decisão»."
+  },
+  {
+   "id": "pt-c2-day27-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Vou fechar em três linhas: o que ficou decidido, o que ficou aberto, e quem faz o quê.",
+   "sentencePt": "Vou fechar em três linhas: o que ficou decidido, o que ficou aberto, e quem faz o quê.",
+   "choices": [
+    "إن لم يتغيّر شيء حتى الجمعة، نمضي كما نحن، وهذا أيضاً قرار.",
+    "ما بقي مفتوحاً له مسؤول وتاريخ، وإلا فلم يبقَ مفتوحاً، بل نُسي.",
+    "سأُغلق في ثلاثة أسطر: ما تقرّر، وما بقي مفتوحاً، ومن يفعل ماذا.",
+    "ما تقرّر هو هذا، ولا يحتاج إلى العودة في الاجتماع القادم."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day27",
+   "sourceSentenceId": "pt-c2-day27-s01",
+   "explanationAr": "«Vou fechar em três linhas: o que ficou decidido, o que ficou aberto, e quem faz o quê.» معناها «سأُغلق في ثلاثة أسطر: ما تقرّر، وما بقي مفتوحاً، ومن يفعل ماذا.»."
+  },
+  {
+   "id": "pt-c2-day27-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O que ficou aberto tem dono e data, senão não ficou aberto, ficou esquecido.",
+   "sentencePt": "O que ficou aberto tem dono e data, senão não ficou aberto, ficou esquecido.",
+   "choices": [
+    "ما بقي مفتوحاً له مسؤول وتاريخ، وإلا فلم يبقَ مفتوحاً، بل نُسي.",
+    "سأُغلق في ثلاثة أسطر: ما تقرّر، وما بقي مفتوحاً، ومن يفعل ماذا.",
+    "إن لم يتغيّر شيء حتى الجمعة، نمضي كما نحن، وهذا أيضاً قرار.",
+    "ما تقرّر هو هذا، ولا يحتاج إلى العودة في الاجتماع القادم."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day27",
+   "sourceSentenceId": "pt-c2-day27-s03",
+   "explanationAr": "«O que ficou aberto tem dono e data, senão não ficou aberto, ficou esquecido.» معناها «ما بقي مفتوحاً له مسؤول وتاريخ، وإلا فلم يبقَ مفتوحاً، بل نُسي.»."
+  },
+  {
+   "id": "pt-c2-day27-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se nada mudar até sexta, seguimos como está, e isso também é uma decisão.",
+   "sentencePt": "Se nada mudar até sexta, seguimos como está, e isso também é uma decisão.",
+   "choices": [
+    "ما بقي مفتوحاً له مسؤول وتاريخ، وإلا فلم يبقَ مفتوحاً، بل نُسي.",
+    "ما تقرّر هو هذا، ولا يحتاج إلى العودة في الاجتماع القادم.",
+    "سأُغلق في ثلاثة أسطر: ما تقرّر، وما بقي مفتوحاً، ومن يفعل ماذا.",
+    "إن لم يتغيّر شيء حتى الجمعة، نمضي كما نحن، وهذا أيضاً قرار."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day27",
+   "sourceSentenceId": "pt-c2-day27-s05",
+   "explanationAr": "«Se nada mudar até sexta, seguimos como está, e isso também é uma decisão.» معناها «إن لم يتغيّر شيء حتى الجمعة، نمضي كما نحن، وهذا أيضاً قرار.»."
+  },
+  {
+   "id": "pt-c2-day27-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "O que ficou ____ é isto, e não precisa voltar na próxima reunião.",
+   "sentencePt": "O que ficou ____ é isto, e não precisa voltar na próxima reunião.",
+   "choices": [
+    "decidido",
+    "algum",
+    "desses",
+    "fechar"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day27",
+   "sourceSentenceId": "pt-c2-day27-s02",
+   "explanationAr": "«O que ficou decidido é isto, e não precisa voltar na próxima reunião.» — الكلمة الصحيحة هي «decidido»."
+  },
+  {
+   "id": "pt-c2-day27-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Você fala com o ____ até quinta; eu escrevo o resumo hoje.",
+   "sentencePt": "Você fala com o ____ até quinta; eu escrevo o resumo hoje.",
+   "choices": [
+    "escrevo",
+    "Resumo",
+    "cliente",
+    "mandar"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day27",
+   "sourceSentenceId": "pt-c2-day27-s04",
+   "explanationAr": "«Você fala com o cliente até quinta; eu escrevo o resumo hoje.» — الكلمة الصحيحة هي «cliente»."
+  },
+  {
+   "id": "pt-c2-day28-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se eu tiver que resumir em uma frase: o documento promete processo e não promete resultado.",
+   "sentencePt": "Se eu tiver que resumir em uma frase: o documento promete processo e não promete resultado.",
+   "choices": [
+    "ما يغيّر القرار في الصفحة السابعة، ولا أحد يصل إليها.",
+    "إن كان عليّ التلخيص في جملة: الوثيقة تعد بإجراء ولا تعد بنتيجة.",
+    "لا تقرّر الميزانية؛ بل تخلق التزاماً بالبتّ حتى مارس.",
+    "من يلخّص جيداً يقرّر أفضل، لأنه يرى ما يبقى بعد الملخص."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day28",
+   "sourceSentenceId": "pt-c2-day28-s06",
+   "explanationAr": "«Se eu tiver que resumir em uma frase: o documento promete processo e não promete resultado.» معناها «إن كان عليّ التلخيص في جملة: الوثيقة تعد بإجراء ولا تعد بنتيجة.»."
+  },
+  {
+   "id": "pt-c2-day28-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ele não decide o orçamento; ele cria a obrigação de decidir até março.",
+   "sentencePt": "Ele não decide o orçamento; ele cria a obrigação de decidir até março.",
+   "choices": [
+    "من يلخّص جيداً يقرّر أفضل، لأنه يرى ما يبقى بعد الملخص.",
+    "ما يغيّر القرار في الصفحة السابعة، ولا أحد يصل إليها.",
+    "إن كان عليّ التلخيص في جملة: الوثيقة تعد بإجراء ولا تعد بنتيجة.",
+    "لا تقرّر الميزانية؛ بل تخلق التزاماً بالبتّ حتى مارس."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day28",
+   "sourceSentenceId": "pt-c2-day28-s04",
+   "explanationAr": "«Ele não decide o orçamento; ele cria a obrigação de decidir até março.» معناها «لا تقرّر الميزانية؛ بل تخلق التزاماً بالبتّ حتى مارس.»."
+  },
+  {
+   "id": "pt-c2-day28-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Quem resume bem decide melhor, porque vê o que sobra depois do resumo.",
+   "sentencePt": "Quem resume bem decide melhor, porque vê o que sobra depois do resumo.",
+   "choices": [
+    "لا تقرّر الميزانية؛ بل تخلق التزاماً بالبتّ حتى مارس.",
+    "ما يغيّر القرار في الصفحة السابعة، ولا أحد يصل إليها.",
+    "من يلخّص جيداً يقرّر أفضل، لأنه يرى ما يبقى بعد الملخص.",
+    "إن كان عليّ التلخيص في جملة: الوثيقة تعد بإجراء ولا تعد بنتيجة."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day28",
+   "sourceSentenceId": "pt-c2-day28-s10",
+   "explanationAr": "«Quem resume bem decide melhor, porque vê o que sobra depois do resumo.» معناها «من يلخّص جيداً يقرّر أفضل، لأنه يرى ما يبقى بعد الملخص.»."
+  },
+  {
+   "id": "pt-c2-day28-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "O ____ decide três coisas e descreve vinte.",
+   "sentencePt": "O ____ decide três coisas e descreve vinte.",
+   "choices": [
+    "resto",
+    "sobra",
+    "documento",
+    "reunião"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day28",
+   "sourceSentenceId": "pt-c2-day28-s01",
+   "explanationAr": "«O documento decide três coisas e descreve vinte.» — الكلمة الصحيحة هي «documento»."
+  },
+  {
+   "id": "pt-c2-day28-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "A primeira linha é a ____; o resto é justificativa.",
+   "sentencePt": "A primeira linha é a ____; o resto é justificativa.",
+   "choices": [
+    "decisão",
+    "anexo",
+    "próxima",
+    "Resumo"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day28",
+   "sourceSentenceId": "pt-c2-day28-s02",
+   "explanationAr": "«A primeira linha é a decisão; o resto é justificativa.» — الكلمة الصحيحة هي «decisão»."
+  },
+  {
+   "id": "pt-c2-day29-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Isso que você fez funciona em metade dos casos, e a outra metade é onde dói.",
+   "sentencePt": "Isso que você fez funciona em metade dos casos, e a outra metade é onde dói.",
+   "choices": [
+    "إن شرحت مرة أخرى بالطريقة نفسها، فالمشكلة مشكلتي، لا مشكلتك.",
+    "أفضل دليل على أنك تعلّمت هو أن تشرحه لشخص آخر.",
+    "ما فعلته يعمل في نصف الحالات، والنصف الآخر هو موضع الألم.",
+    "السؤال الذي يبدو بديهياً هو الذي يستحيي من طرحه معظم الناس."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day29",
+   "sourceSentenceId": "pt-c2-day29-s04",
+   "explanationAr": "«Isso que você fez funciona em metade dos casos, e a outra metade é onde dói.» معناها «ما فعلته يعمل في نصف الحالات، والنصف الآخر هو موضع الألم.»."
+  },
+  {
+   "id": "pt-c2-day29-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A pergunta que parece óbvia é a que quase todo mundo tem vergonha de fazer.",
+   "sentencePt": "A pergunta que parece óbvia é a que quase todo mundo tem vergonha de fazer.",
+   "choices": [
+    "السؤال الذي يبدو بديهياً هو الذي يستحيي من طرحه معظم الناس.",
+    "ما فعلته يعمل في نصف الحالات، والنصف الآخر هو موضع الألم.",
+    "أفضل دليل على أنك تعلّمت هو أن تشرحه لشخص آخر.",
+    "إن شرحت مرة أخرى بالطريقة نفسها، فالمشكلة مشكلتي، لا مشكلتك."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day29",
+   "sourceSentenceId": "pt-c2-day29-s06",
+   "explanationAr": "«A pergunta que parece óbvia é a que quase todo mundo tem vergonha de fazer.» معناها «السؤال الذي يبدو بديهياً هو الذي يستحيي من طرحه معظم الناس.»."
+  },
+  {
+   "id": "pt-c2-day29-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A melhor prova de que você aprendeu é você explicar isso para outra pessoa.",
+   "sentencePt": "A melhor prova de que você aprendeu é você explicar isso para outra pessoa.",
+   "choices": [
+    "السؤال الذي يبدو بديهياً هو الذي يستحيي من طرحه معظم الناس.",
+    "أفضل دليل على أنك تعلّمت هو أن تشرحه لشخص آخر.",
+    "ما فعلته يعمل في نصف الحالات، والنصف الآخر هو موضع الألم.",
+    "إن شرحت مرة أخرى بالطريقة نفسها، فالمشكلة مشكلتي، لا مشكلتك."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day29",
+   "sourceSentenceId": "pt-c2-day29-s10",
+   "explanationAr": "«A melhor prova de que você aprendeu é você explicar isso para outra pessoa.» معناها «أفضل دليل على أنك تعلّمت هو أن تشرحه لشخص آخر.»."
+  },
+  {
+   "id": "pt-c2-day29-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Antes de ____, eu pergunto o que você já tentou.",
+   "sentencePt": "Antes de ____, eu pergunto o que você já tentou.",
+   "choices": [
+    "equipe",
+    "pergunta",
+    "explicar",
+    "tentou"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day29",
+   "sourceSentenceId": "pt-c2-day29-s01",
+   "explanationAr": "«Antes de explicar, eu pergunto o que você já tentou.» — الكلمة الصحيحة هي «explicar»."
+  },
+  {
+   "id": "pt-c2-day29-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Você está a um ____, e o passo é este.",
+   "sentencePt": "Você está a um ____, e o passo é este.",
+   "choices": [
+    "precisa",
+    "quase",
+    "passo",
+    "saber"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day29",
+   "sourceSentenceId": "pt-c2-day29-s02",
+   "explanationAr": "«Você está a um passo, e o passo é este.» — الكلمة الصحيحة هي «passo»."
+  },
+  {
+   "id": "pt-c2-day30-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "E eu também. Você percebeu que a gente passou trinta dias discutindo para chegar a quatro parágrafos?",
+   "sentencePt": "E eu também. Você percebeu que a gente passou trinta dias discutindo para chegar a quatro parágrafos?",
+   "choices": [
+    "وأنا أيضاً. هل انتبهت إلى أننا قضينا ثلاثين يوماً نتناقش لنصل إلى أربع فقرات؟",
+    "قاعدة الإشعار: سبعة أيام لتغيير النطاق، وخمسة إن وُجد سبب مكتوب.",
+    "وأنا أخطأت في ألّا أسأل قبل أن أقرّر. هل يدخل الأمران في الاتفاق؟",
+    "يدخلان، في سطر واحد، دون تفصيل. التفصيل لا ينفع أحداً بعد ثلاثة أشهر."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-c2-day30",
+   "sourceSentenceId": "pt-c2-day30-s26",
+   "explanationAr": "«E eu também. Você percebeu que a gente passou trinta dias discutindo para chegar a quatro parágrafos?» معناها «وأنا أيضاً. هل انتبهت إلى أننا قضينا ثلاثين يوماً نتناقش لنصل إلى أربع فقرات؟»."
+  },
+  {
+   "id": "pt-c2-day30-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Então está fechado: aviso, resposta, dinheiro, revisão, e uma linha sobre o erro dos dois.",
+   "sentencePt": "Então está fechado: aviso, resposta, dinheiro, revisão, e uma linha sobre o erro dos dois.",
+   "choices": [
+    "وأنا أيضاً. هل انتبهت إلى أننا قضينا ثلاثين يوماً نتناقش لنصل إلى أربع فقرات؟",
+    "يدخلان، في سطر واحد، دون تفصيل. التفصيل لا ينفع أحداً بعد ثلاثة أشهر.",
+    "إذن أُغلق: إشعار، وردّ، ومال، ومراجعة، وسطر عن خطأ الطرفين.",
+    "وأنا أخطأت في ألّا أسأل قبل أن أقرّر. هل يدخل الأمران في الاتفاق؟"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day30",
+   "sourceSentenceId": "pt-c2-day30-s29",
+   "explanationAr": "«Então está fechado: aviso, resposta, dinheiro, revisão, e uma linha sobre o erro dos dois.» معناها «إذن أُغلق: إشعار، وردّ، ومال، ومراجعة، وسطر عن خطأ الطرفين.»."
+  },
+  {
+   "id": "pt-c2-day30-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Aceito, e acrescento: eu não te avisei por telefone porque achei que já estava claro.",
+   "sentencePt": "Aceito, e acrescento: eu não te avisei por telefone porque achei que já estava claro.",
+   "choices": [
+    "وأنا أيضاً. هل انتبهت إلى أننا قضينا ثلاثين يوماً نتناقش لنصل إلى أربع فقرات؟",
+    "وأنا أخطأت في ألّا أسأل قبل أن أقرّر. هل يدخل الأمران في الاتفاق؟",
+    "يدخلان، في سطر واحد، دون تفصيل. التفصيل لا ينفع أحداً بعد ثلاثة أشهر.",
+    "أقبل، وأضيف: لم أُبلغك هاتفياً لأنني ظننت أن الأمر كان واضحاً."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-c2-day30",
+   "sourceSentenceId": "pt-c2-day30-s05",
+   "explanationAr": "«Aceito, e acrescento: eu não te avisei por telefone porque achei que já estava claro.» معناها «أقبل، وأضيف: لم أُبلغك هاتفياً لأنني ظننت أن الأمر كان واضحاً.»."
+  },
+  {
+   "id": "pt-c2-day30-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "A gente chegou até aqui sem ____ nada, e eu quero fechar hoje.",
+   "sentencePt": "A gente chegou até aqui sem ____ nada, e eu quero fechar hoje.",
+   "choices": [
+    "objeção",
+    "combinado",
+    "quebrar",
+    "furar"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-c2-day30",
+   "sourceSentenceId": "pt-c2-day30-s01",
+   "explanationAr": "«A gente chegou até aqui sem quebrar nada, e eu quero fechar hoje.» — الكلمة الصحيحة هي «quebrar»."
+  },
+  {
+   "id": "pt-c2-day30-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Eu também quero, com uma ____: o que ficou mal dito no caminho entra no acordo.",
+   "sentencePt": "Eu também quero, com uma ____: o que ficou mal dito no caminho entra no acordo.",
+   "choices": [
+    "Entram",
+    "condição",
+    "houver",
+    "existe"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-c2-day30",
+   "sourceSentenceId": "pt-c2-day30-s02",
+   "explanationAr": "«Eu também quero, com uma condição: o que ficou mal dito no caminho entra no acordo.» — الكلمة الصحيحة هي «condição»."
+  }
+ ]
+}

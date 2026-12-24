@@ -1,0 +1,47 @@
+{
+ "exam": "pt-c2-final",
+ "status": "published behind the 30 served C2 days; reader pass done by reading, 10 items failed and all 10 fixed in the builder (1 twin map, 9 blank moves), 0 dropped, 0 invented",
+ "readerPass": "by reading, as main set as the standard for every exam after C1",
+ "translate": {
+  "read": 90,
+  "failed": 1,
+  "failedIds": [
+   "pt-c2-day06-q02"
+  ],
+  "reason": "day 6 is the three-register day: each idea ships three times (spoken, professional, formal), so a register sibling honestly translates the prompt. Fixed with a TWIN map for day 6's three triples: siblings can never be distractors and two siblings never sit in one item. Day 6 re-read after the fix.",
+  "check": "0 translate items left with a distractor sharing 40 percent or more of its Arabic tokens with the correct answer"
+ },
+ "cloze": {
+  "read": 60,
+  "failed": 9,
+  "failedIds": [
+   "pt-c2-day03-q05",
+   "pt-c2-day09-q05",
+   "pt-c2-day11-q04",
+   "pt-c2-day15-q04",
+   "pt-c2-day16-q05",
+   "pt-c2-day17-q05",
+   "pt-c2-day21-q05",
+   "pt-c2-day25-q05",
+   "pt-c2-day28-q05"
+  ],
+  "reason": "each had a distractor that could honestly fill the blank (certo beside errado, saber beside conferir, anexo beside justificativa, expira beside responde, dizer beside avisou, decisão beside cláusula, sexta beside decisão, decidiu beside costuma, recusa beside teimosia). Fixed by moving the blank to another word of the same shipped sentence where the same-day alternatives cannot sit. No word invented.",
+  "mechanicalCheck": "0 cloze items where a distractor also completes a shipped sentence"
+ },
+ "droppedItems": 0,
+ "inventedItems": 0,
+ "validator": "check_exam_c2.py (check_exam.py with the B2 own-day rule off, same as C1): EXAM PASS, index-correct 150/150",
+ "totals": {
+  "items": 150,
+  "days": 30,
+  "translate": 90,
+  "cloze": 60,
+  "perDay": 5,
+  "correctIndexSpread": {
+   "0": 47,
+   "1": 29,
+   "2": 41,
+   "3": 33
+  }
+ }
+}
